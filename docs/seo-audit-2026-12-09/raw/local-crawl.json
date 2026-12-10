@@ -1,0 +1,751 @@
+[
+  {
+    "path": "/",
+    "status": 200,
+    "location": null,
+    "xRobots": null,
+    "title": "Esperienze dal vivo a Torino | Black Bulls Lab",
+    "desc": "Format ed esperienze dal vivo a Torino in cui il pubblico è parte attiva: A Cena con il Bugiardo, eventi privati, aziende e location.",
+    "canonical": "https://blackbullslab.it",
+    "robots": "index, follow",
+    "ogTitle": "Esperienze dal vivo a Torino | Black Bulls Lab",
+    "ogUrl": "https://blackbullslab.it",
+    "ogImage": "https://blackbullslab.it/images/brand/bg-hero-wide.webp",
+    "lang": "it",
+    "h1": [
+      "Il pubblico cambia tutto."
+    ],
+    "ld": [
+      "Organization",
+      "WebSite"
+    ],
+    "internalLinks": 15,
+    "words": 423,
+    "imgsNoAlt": 0
+  },
+  {
+    "path": "/blog",
+    "status": 200,
+    "location": null,
+    "xRobots": null,
+    "title": "Blog | Idee e Storie dal Laboratorio | Black Bulls Lab",
+    "desc": "Idee per serate originali a Torino, dietro le quinte dei nostri format e storie del team. Entra nel laboratorio delle emozioni di Black Bulls Lab",
+    "canonical": "https://blackbullslab.it/blog",
+    "robots": "index, follow",
+    "ogTitle": "Blog | Idee e Storie dal Laboratorio | Black Bulls Lab",
+    "ogUrl": "https://blackbullslab.it/blog",
+    "ogImage": "https://blackbullslab.it/images/brand/bg-hero-wide.webp",
+    "lang": "it",
+    "h1": [
+      "DAL LABORATORIO."
+    ],
+    "ld": [
+      "Organization",
+      "WebSite"
+    ],
+    "internalLinks": 16,
+    "words": 331,
+    "imgsNoAlt": 0
+  },
+  {
+    "path": "/blog/benvenuti-nel-lab",
+    "status": 200,
+    "location": null,
+    "xRobots": null,
+    "title": "Benvenuti nel Lab: il futuro dell'intrattenimento | Black Bulls Lab",
+    "desc": "Scopri la visione di Black Bulls Lab. Come trasformiamo una semplice cena in un'esperienza immersiva a Torino con format dal vivo e partecipazione",
+    "canonical": "https://blackbullslab.it/blog/benvenuti-nel-lab",
+    "robots": "index, follow",
+    "ogTitle": "Benvenuti nel Lab: il futuro dell'intrattenimento | Black Bulls Lab",
+    "ogUrl": "https://blackbullslab.it/blog/benvenuti-nel-lab",
+    "ogImage": "https://blackbullslab.it/images/brand/bg-venue-crowd.webp",
+    "lang": "it",
+    "h1": [
+      "Benvenuti nel Lab: il futuro dell&#x27;intrattenimento"
+    ],
+    "ld": [
+      "Organization",
+      "Article",
+      "WebSite"
+    ],
+    "internalLinks": 12,
+    "words": 353,
+    "imgsNoAlt": 0
+  },
+  {
+    "path": "/blog/cena-aziendale-originale-torino",
+    "status": 200,
+    "location": null,
+    "xRobots": null,
+    "title": "Cena aziendale a Torino: come organizzarne una che i colleghi ricordano davvero | Black Bulls Lab",
+    "desc": "Come organizzare una cena aziendale a Torino in cui i colleghi interagiscono davvero: errori da evitare, format dal vivo e come chiedere un preventivo.",
+    "canonical": "https://blackbullslab.it/blog/cena-aziendale-originale-torino",
+    "robots": "index, follow",
+    "ogTitle": "Cena aziendale a Torino: come organizzarne una che i colleghi ricordano davvero | Black Bulls Lab",
+    "ogUrl": "https://blackbullslab.it/blog/cena-aziendale-originale-torino",
+    "ogImage": "https://blackbullslab.it/images/brand/service-plating.webp",
+    "lang": "it",
+    "h1": [
+      "Cena aziendale a Torino: come organizzarne una che i colleghi ricordano davvero"
+    ],
+    "ld": [
+      "Organization",
+      "Article",
+      "WebSite"
+    ],
+    "internalLinks": 14,
+    "words": 819,
+    "imgsNoAlt": 0
+  },
+  {
+    "path": "/blog/cosa-fare-torino-sabato-sera",
+    "status": 200,
+    "location": null,
+    "xRobots": null,
+    "title": "Cosa fare a Torino sabato sera? 7 idee originali | Black Bulls Lab",
+    "desc": "Sette idee per un sabato sera diverso a Torino: cene interattive, format dal vivo, musica e musei.",
+    "canonical": "https://blackbullslab.it/blog/cosa-fare-torino-sabato-sera",
+    "robots": "index, follow",
+    "ogTitle": "Cosa fare a Torino sabato sera? 7 idee originali | Black Bulls Lab",
+    "ogUrl": "https://blackbullslab.it/blog/cosa-fare-torino-sabato-sera",
+    "ogImage": "https://blackbullslab.it/images/brand/bg-venue-crowd.webp",
+    "lang": "it",
+    "h1": [
+      "Cosa fare a Torino sabato sera? 7 idee originali"
+    ],
+    "ld": [
+      "Organization",
+      "Article",
+      "WebSite"
+    ],
+    "internalLinks": 16,
+    "words": 521,
+    "imgsNoAlt": 0
+  },
+  {
+    "path": "/blog/dietro-le-quinte-cena-con-delitto",
+    "status": 200,
+    "location": null,
+    "xRobots": null,
+    "title": "Dietro le quinte: come progettiamo una Cena con Delitto a Torino | Black Bulls Lab",
+    "desc": "Come si costruisce una Cena con Delitto dall'inizio alla fine: Julian Halili racconta il processo creativo dietro la serata.",
+    "canonical": "https://blackbullslab.it/blog/dietro-le-quinte-cena-con-delitto",
+    "robots": "index, follow",
+    "ogTitle": "Dietro le quinte: come progettiamo una Cena con Delitto a Torino | Black Bulls Lab",
+    "ogUrl": "https://blackbullslab.it/blog/dietro-le-quinte-cena-con-delitto",
+    "ogImage": "https://blackbullslab.it/images/brand/bg-stage-lights.webp",
+    "lang": "it",
+    "h1": [
+      "Dietro le quinte: come progettiamo una Cena con Delitto a Torino"
+    ],
+    "ld": [
+      "Organization",
+      "Article",
+      "WebSite"
+    ],
+    "internalLinks": 13,
+    "words": 642,
+    "imgsNoAlt": 0
+  },
+  {
+    "path": "/calendario",
+    "status": 200,
+    "location": null,
+    "xRobots": null,
+    "title": "Prossime date ed eventi a Torino | Black Bulls Lab",
+    "desc": "Consulta le prossime esperienze ed eventi Black Bulls Lab a Torino e in Piemonte.",
+    "canonical": "https://blackbullslab.it/calendario",
+    "robots": "index, follow",
+    "ogTitle": "Prossime date ed eventi a Torino | Black Bulls Lab",
+    "ogUrl": "https://blackbullslab.it/calendario",
+    "ogImage": null,
+    "lang": "it",
+    "h1": [
+      "Prossime Date"
+    ],
+    "ld": [
+      "Organization",
+      "WebSite"
+    ],
+    "internalLinks": 13,
+    "words": 195,
+    "imgsNoAlt": 0
+  },
+  {
+    "path": "/capodanno-torino",
+    "status": 200,
+    "location": null,
+    "xRobots": null,
+    "title": "Cena di Capodanno a Torino con musica dal vivo | Black Bulls Lab",
+    "desc": "Capodanno 2027 a Torino: cena musicale il 31 dicembre all’XO Restaurant Café, Via Po 46. Menu completo, vino incluso e musica dal vivo, 80 € a persona.",
+    "canonical": "https://blackbullslab.it/capodanno-torino",
+    "robots": "index, follow",
+    "ogTitle": "Cena di Capodanno a Torino con musica dal vivo | Black Bulls Lab",
+    "ogUrl": "https://blackbullslab.it/capodanno-torino",
+    "ogImage": "https://blackbullslab.it/images/eventi/capodanno/og.webp",
+    "lang": "it",
+    "h1": [
+      "Cena musicale di Capodanno a Torino."
+    ],
+    "ld": [
+      "Organization",
+      "Event",
+      "BreadcrumbList",
+      "FAQPage",
+      "WebSite"
+    ],
+    "internalLinks": 12,
+    "words": 596,
+    "imgsNoAlt": 0
+  },
+  {
+    "path": "/chi-siamo",
+    "status": 200,
+    "location": null,
+    "xRobots": null,
+    "title": "Chi siamo, format ed esperienze dal vivo a Torino | Black Bulls Lab",
+    "desc": "Black Bulls Lab è il laboratorio creativo di Torino che progetta format ed esperienze dal vivo per pubblico, aziende, privati e location.",
+    "canonical": "https://blackbullslab.it/chi-siamo",
+    "robots": "index, follow",
+    "ogTitle": "Chi siamo | Black Bulls Lab, format ed esperienze dal vivo a Torino",
+    "ogUrl": "https://blackbullslab.it/chi-siamo",
+    "ogImage": "https://blackbullslab.it/images/brand/bg-stage-lights.webp",
+    "lang": "it",
+    "h1": [
+      "Black Bulls Lab"
+    ],
+    "ld": [
+      "Organization",
+      "AboutPage",
+      "FAQPage",
+      "WebSite"
+    ],
+    "internalLinks": 12,
+    "words": 565,
+    "imgsNoAlt": 0
+  },
+  {
+    "path": "/contatti",
+    "status": 200,
+    "location": null,
+    "xRobots": null,
+    "title": "Contatti a Torino | Black Bulls Lab",
+    "desc": "Contatta Black Bulls Lab a Torino per informazioni su format ed esperienze dal vivo, eventi aziendali, feste private e collaborazioni con location.",
+    "canonical": "https://blackbullslab.it/contatti",
+    "robots": "index, follow",
+    "ogTitle": "Contatti | Black Bulls Lab a Torino",
+    "ogUrl": "https://blackbullslab.it/contatti",
+    "ogImage": "https://blackbullslab.it/images/brand/bg-hero-wide.webp",
+    "lang": "it",
+    "h1": [
+      "La prossima esperienza inizia da qui."
+    ],
+    "ld": [
+      "Organization",
+      "WebSite"
+    ],
+    "internalLinks": 11,
+    "words": 257,
+    "imgsNoAlt": 0
+  },
+  {
+    "path": "/cookie-policy",
+    "status": 200,
+    "location": null,
+    "xRobots": null,
+    "title": "Cookie Policy | Black Bulls Lab",
+    "desc": "Informativa sull'utilizzo dei cookie della piattaforma Black Bulls Lab.",
+    "canonical": "https://blackbullslab.it/cookie-policy",
+    "robots": "index, follow",
+    "ogTitle": "Cookie Policy | Black Bulls Lab",
+    "ogUrl": "https://blackbullslab.it/cookie-policy",
+    "ogImage": null,
+    "lang": "it",
+    "h1": [
+      "COOKIE"
+    ],
+    "ld": [
+      "Organization",
+      "WebSite"
+    ],
+    "internalLinks": 12,
+    "words": 436,
+    "imgsNoAlt": 0
+  },
+  {
+    "path": "/eventi-aziendali",
+    "status": 200,
+    "location": null,
+    "xRobots": null,
+    "title": "Team building ed eventi aziendali a Torino | Black Bulls Lab",
+    "desc": "Black Bulls Lab progetta team building ed eventi aziendali a Torino basati su format dal vivo, interazione tra partecipanti, regia e dinamiche sociali.",
+    "canonical": "https://blackbullslab.it/eventi-aziendali",
+    "robots": "index, follow",
+    "ogTitle": "Team building ed eventi aziendali a Torino | Black Bulls Lab",
+    "ogUrl": "https://blackbullslab.it/eventi-aziendali",
+    "ogImage": "https://blackbullslab.it/images/brand/bg-stage-lights.webp",
+    "lang": "it",
+    "h1": [
+      "Team building ed eventi aziendali a Torino che fanno interagire le persone."
+    ],
+    "ld": [
+      "Organization",
+      "Service",
+      "FAQPage",
+      "WebSite"
+    ],
+    "internalLinks": 11,
+    "words": 643,
+    "imgsNoAlt": 0
+  },
+  {
+    "path": "/eventi-privati",
+    "status": 200,
+    "location": null,
+    "xRobots": null,
+    "title": "Feste private a Torino | Black Bulls Lab",
+    "desc": "Black Bulls Lab crea format ed esperienze dal vivo per feste private a Torino e in Piemonte, con invitati protagonisti.",
+    "canonical": "https://blackbullslab.it/eventi-privati",
+    "robots": "index, follow",
+    "ogTitle": "Feste private a Torino | Black Bulls Lab",
+    "ogUrl": "https://blackbullslab.it/eventi-privati",
+    "ogImage": "https://blackbullslab.it/images/brand/bg-hero-wide.webp",
+    "lang": "it",
+    "h1": [
+      "Feste private a Torino con i tuoi invitati protagonisti."
+    ],
+    "ld": [
+      "Organization",
+      "Service",
+      "FAQPage",
+      "WebSite"
+    ],
+    "internalLinks": 11,
+    "words": 717,
+    "imgsNoAlt": 0
+  },
+  {
+    "path": "/format",
+    "status": 200,
+    "location": null,
+    "xRobots": null,
+    "title": "Format ed esperienze dal vivo a Torino | Black Bulls Lab",
+    "desc": "Scopri le esperienze Black Bulls Lab: format dal vivo per pubblico, aziende, feste private e location a Torino e in Piemonte.",
+    "canonical": "https://blackbullslab.it/format",
+    "robots": "index, follow",
+    "ogTitle": "Format ed esperienze dal vivo a Torino | Black Bulls Lab",
+    "ogUrl": "https://blackbullslab.it/format",
+    "ogImage": "https://blackbullslab.it/images/brand/bg-hero-wide.webp",
+    "lang": "it",
+    "h1": [
+      "Esperienze Black Bulls Lab"
+    ],
+    "ld": [
+      "Organization",
+      "WebSite"
+    ],
+    "internalLinks": 15,
+    "words": 513,
+    "imgsNoAlt": 0
+  },
+  {
+    "path": "/format/a-cena-con-il-bugiardo",
+    "status": 200,
+    "location": null,
+    "xRobots": null,
+    "title": "A Cena con il Bugiardo | Black Bulls Lab",
+    "desc": "Una cena. Un bugiardo. Nessun attore. Entra nella lista d’attesa per la sessione pilota a Torino.",
+    "canonical": "https://blackbullslab.it/format/a-cena-con-il-bugiardo",
+    "robots": "index, follow",
+    "ogTitle": "A Cena con il Bugiardo | Black Bulls Lab",
+    "ogUrl": "https://blackbullslab.it/format/a-cena-con-il-bugiardo",
+    "ogImage": "https://blackbullslab.it/images/format/a-cena-con-il-bugiardo/og.webp",
+    "lang": "it",
+    "h1": [
+      ""
+    ],
+    "ld": [
+      "Organization",
+      "WebSite"
+    ],
+    "internalLinks": 12,
+    "words": 555,
+    "imgsNoAlt": 0
+  },
+  {
+    "path": "/format/cena-con-delitto",
+    "status": 200,
+    "location": null,
+    "xRobots": null,
+    "title": "Cena con Delitto a Torino | Black Bulls Lab",
+    "desc": "Cena con Delitto a Torino con Black Bulls Lab: segui il caso, raccogli gli indizi e ricostruisci l’accaduto durante la cena. Date pubbliche e preventivi.",
+    "canonical": "https://blackbullslab.it/format/cena-con-delitto",
+    "robots": "index, follow",
+    "ogTitle": "Cena con Delitto a Torino | Black Bulls Lab",
+    "ogUrl": "https://blackbullslab.it/format/cena-con-delitto",
+    "ogImage": "https://blackbullslab.it/images/brand/bg-stage-lights.webp",
+    "lang": "it",
+    "h1": [
+      "Cena con Delitto a Torino."
+    ],
+    "ld": [
+      "Organization",
+      "Service",
+      "FAQPage",
+      "WebSite"
+    ],
+    "internalLinks": 12,
+    "words": 434,
+    "imgsNoAlt": 0
+  },
+  {
+    "path": "/format/il-palqo",
+    "status": 200,
+    "location": null,
+    "xRobots": null,
+    "title": "Il PalQo: dinner & show a Torino | Black Bulls Lab",
+    "desc": "Il PalQo è un dinner & show live con stand-up, improvvisazione, conduzione e interazione con il pubblico a Torino.",
+    "canonical": "https://blackbullslab.it/format/il-palqo",
+    "robots": "index, follow",
+    "ogTitle": "Il PalQo: dinner & show a Torino | Black Bulls Lab",
+    "ogUrl": "https://blackbullslab.it/format/il-palqo",
+    "ogImage": "https://blackbullslab.it/images/brand/vibe-live-jazz.webp",
+    "lang": "it",
+    "h1": [
+      "Il PalQo Dinner &amp; show a Torino."
+    ],
+    "ld": [
+      "Organization",
+      "Service",
+      "FAQPage",
+      "WebSite"
+    ],
+    "internalLinks": 12,
+    "words": 386,
+    "imgsNoAlt": 0
+  },
+  {
+    "path": "/format/the-golden-voice",
+    "status": 200,
+    "location": null,
+    "xRobots": null,
+    "title": "The Golden Voice: concorso canoro a Torino | Black Bulls Lab",
+    "desc": "The Golden Voice è il concorso canoro di Black Bulls Lab, in preparazione a Torino. Se canti, lascia il tuo interesse: date e regolamento sono in definizione.",
+    "canonical": "https://blackbullslab.it/format/the-golden-voice",
+    "robots": "index, follow",
+    "ogTitle": "The Golden Voice: concorso canoro a Torino | Black Bulls Lab",
+    "ogUrl": "https://blackbullslab.it/format/the-golden-voice",
+    "ogImage": "https://blackbullslab.it/images/brand/service-performance.webp",
+    "lang": "it",
+    "h1": [
+      "Ogni voce lascia il segno."
+    ],
+    "ld": [
+      "Organization",
+      "FAQPage",
+      "WebSite"
+    ],
+    "internalLinks": 12,
+    "words": 409,
+    "imgsNoAlt": 0
+  },
+  {
+    "path": "/locali-partner",
+    "status": 200,
+    "location": null,
+    "xRobots": null,
+    "title": "Format ed eventi per ristoranti e locali a Torino | Black Bulls Lab",
+    "desc": "Black Bulls Lab collabora con ristoranti, bistrot, hotel e location di Torino e Piemonte per ospitare format ed esperienze dal vivo.",
+    "canonical": "https://blackbullslab.it/locali-partner",
+    "robots": "index, follow",
+    "ogTitle": "Format ed eventi per ristoranti e locali a Torino | Black Bulls Lab",
+    "ogUrl": "https://blackbullslab.it/locali-partner",
+    "ogImage": "https://blackbullslab.it/images/brand/bg-venue-crowd.webp",
+    "lang": "it",
+    "h1": [
+      "Porta un format Black Bulls Lab nel tuo locale."
+    ],
+    "ld": [
+      "Organization",
+      "Service",
+      "FAQPage",
+      "WebSite"
+    ],
+    "internalLinks": 14,
+    "words": 649,
+    "imgsNoAlt": 0
+  },
+  {
+    "path": "/privacy-policy",
+    "status": 200,
+    "location": null,
+    "xRobots": null,
+    "title": "Privacy Policy | Black Bulls Lab",
+    "desc": "Informativa sulla privacy e trattamento dei dati personali del Black Bulls Lab e delle liste d'attesa dei format.",
+    "canonical": "https://blackbullslab.it/privacy-policy",
+    "robots": "index, follow",
+    "ogTitle": "Privacy Policy | Black Bulls Lab",
+    "ogUrl": "https://blackbullslab.it/privacy-policy",
+    "ogImage": null,
+    "lang": "it",
+    "h1": [
+      "PRIVACY"
+    ],
+    "ld": [
+      "Organization",
+      "WebSite"
+    ],
+    "internalLinks": 12,
+    "words": 828,
+    "imgsNoAlt": 0
+  },
+  {
+    "path": "/team/julian",
+    "status": 200,
+    "location": null,
+    "xRobots": null,
+    "title": "Julian Halili | Black Bulls Lab",
+    "desc": "L'architetto del Black Bulls Lab. Unisce l'organizzazione logistica alla cura ossessiva per l'esperienza immersiva, creando format scalabili e indimenticab",
+    "canonical": "https://blackbullslab.it",
+    "robots": "index, follow",
+    "ogTitle": "Julian Halili | Black Bulls Lab",
+    "ogUrl": null,
+    "ogImage": "https://blackbullslab.it/images/team/julian-halili.png",
+    "lang": "it",
+    "h1": [
+      "Julian Halili"
+    ],
+    "ld": [
+      "Organization",
+      "WebSite"
+    ],
+    "internalLinks": 12,
+    "words": 216,
+    "imgsNoAlt": 0
+  },
+  {
+    "path": "/team/manuel",
+    "status": 200,
+    "location": null,
+    "xRobots": null,
+    "title": "Manuel Epifani | Black Bulls Lab",
+    "desc": "Comico di Stand-up e improvvisatore, porta sul palco l’assurdità della realtà con follia tra Torino e la Puglia.",
+    "canonical": "https://blackbullslab.it",
+    "robots": "index, follow",
+    "ogTitle": "Manuel Epifani | Black Bulls Lab",
+    "ogUrl": null,
+    "ogImage": "https://blackbullslab.it/images/team/emanuel-epifani.webp",
+    "lang": "it",
+    "h1": [
+      "Manuel Epifani"
+    ],
+    "ld": [
+      "Organization",
+      "WebSite"
+    ],
+    "internalLinks": 12,
+    "words": 338,
+    "imgsNoAlt": 0
+  },
+  {
+    "path": "/team/maurizio",
+    "status": 200,
+    "location": null,
+    "xRobots": null,
+    "title": "Maurizio Percassi | Black Bulls Lab",
+    "desc": "Nato e cresciuto a Torino, Maurizio trasforma ogni vizio e situazione quotidiana in materiale comico. Un artista che unisce ritmo, presenza scenica e una s",
+    "canonical": "https://blackbullslab.it",
+    "robots": "index, follow",
+    "ogTitle": "Maurizio Percassi | Black Bulls Lab",
+    "ogUrl": null,
+    "ogImage": "https://blackbullslab.it/images/team/maurizio-percasi-v2.webp",
+    "lang": "it",
+    "h1": [
+      "Maurizio Percassi"
+    ],
+    "ld": [
+      "Organization",
+      "WebSite"
+    ],
+    "internalLinks": 12,
+    "words": 332,
+    "imgsNoAlt": 0
+  },
+  {
+    "path": "/case-study",
+    "status": 200,
+    "location": null,
+    "xRobots": null,
+    "title": "Case Study | Black Bulls Lab",
+    "desc": "Pagina informativa di Black Bulls Lab.",
+    "canonical": "https://blackbullslab.it/case-study",
+    "robots": "noindex, follow",
+    "ogTitle": "Case Study | Black Bulls Lab",
+    "ogUrl": "https://blackbullslab.it/case-study",
+    "ogImage": null,
+    "lang": "it",
+    "h1": [
+      "Case Study"
+    ],
+    "ld": [
+      "Organization",
+      "WebSite"
+    ],
+    "internalLinks": 12,
+    "words": 137,
+    "imgsNoAlt": 0
+  },
+  {
+    "path": "/gallery",
+    "status": 200,
+    "location": null,
+    "xRobots": null,
+    "title": "Gallery | Black Bulls Lab",
+    "desc": "Esplora la galleria fotografica di Black Bulls Lab. Guarda i momenti più iconici dei nostri dinner show, performance e serate esclusive a Torino.",
+    "canonical": "https://blackbullslab.it/gallery",
+    "robots": "noindex, follow",
+    "ogTitle": "Galleria Foto | Black Bulls Lab — Momenti d'Atmosfera",
+    "ogUrl": "https://blackbullslab.it/gallery",
+    "ogImage": null,
+    "lang": "it",
+    "h1": [
+      "IL NOSTRO"
+    ],
+    "ld": [
+      "Organization",
+      "WebSite"
+    ],
+    "internalLinks": 12,
+    "words": 163,
+    "imgsNoAlt": 0
+  },
+  {
+    "path": "/checkin",
+    "status": 307,
+    "location": "/admin/login?next=%2Fcheckin",
+    "xRobots": null,
+    "title": "Esperienze dal vivo a Torino | Black Bulls Lab",
+    "desc": "Format ed esperienze dal vivo in cui il pubblico cambia ciò che succede: serate pubbliche, eventi privati, aziende e location.",
+    "canonical": "https://blackbullslab.it",
+    "robots": "noindex, follow",
+    "ogTitle": "Esperienze dal vivo a Torino | Black Bulls Lab",
+    "ogUrl": "https://blackbullslab.it",
+    "ogImage": "https://blackbullslab.it/images/brand/bg-hero-wide.webp",
+    "lang": null,
+    "h1": [],
+    "ld": [],
+    "internalLinks": 0,
+    "words": 2,
+    "imgsNoAlt": 0
+  },
+  {
+    "path": "/profile",
+    "status": 200,
+    "location": null,
+    "xRobots": null,
+    "title": "Esperienze dal vivo a Torino | Black Bulls Lab",
+    "desc": "Format ed esperienze dal vivo in cui il pubblico cambia ciò che succede: serate pubbliche, eventi privati, aziende e location.",
+    "canonical": "https://blackbullslab.it",
+    "robots": "noindex, follow",
+    "ogTitle": "Esperienze dal vivo a Torino | Black Bulls Lab",
+    "ogUrl": "https://blackbullslab.it",
+    "ogImage": "https://blackbullslab.it/images/brand/bg-hero-wide.webp",
+    "lang": "it",
+    "h1": [
+      "Area Personale"
+    ],
+    "ld": [
+      "Organization",
+      "WebSite"
+    ],
+    "internalLinks": 12,
+    "words": 139,
+    "imgsNoAlt": 0
+  },
+  {
+    "path": "/success",
+    "status": 307,
+    "location": "/",
+    "xRobots": null,
+    "title": "Stato prenotazione | Black Bulls Lab",
+    "desc": "Format ed esperienze dal vivo in cui il pubblico cambia ciò che succede: serate pubbliche, eventi privati, aziende e location.",
+    "canonical": "https://blackbullslab.it/success",
+    "robots": "noindex, nofollow",
+    "ogTitle": "Esperienze dal vivo a Torino | Black Bulls Lab",
+    "ogUrl": "https://blackbullslab.it",
+    "ogImage": "https://blackbullslab.it/images/brand/bg-hero-wide.webp",
+    "lang": null,
+    "h1": [],
+    "ld": [],
+    "internalLinks": 0,
+    "words": 2,
+    "imgsNoAlt": 0
+  },
+  {
+    "path": "/talents",
+    "status": 200,
+    "location": null,
+    "xRobots": null,
+    "title": "Artisti e Performer | Unisciti al Lab | Black Bulls Lab",
+    "desc": "Incontra i talenti di Black Bulls Lab a Torino. Sei un artista o un performer? Unisciti al nostro laboratorio e crea con noi eventi indimenticabili",
+    "canonical": "https://blackbullslab.it/talents",
+    "robots": "noindex, follow",
+    "ogTitle": "Artisti e Performer | Unisciti al Lab | Black Bulls Lab",
+    "ogUrl": "https://blackbullslab.it/talents",
+    "ogImage": "https://blackbullslab.it/images/brand/bg-stage-lights.webp",
+    "lang": "it",
+    "h1": [
+      "Entra nel Cast."
+    ],
+    "ld": [
+      "Organization",
+      "WebSite"
+    ],
+    "internalLinks": 12,
+    "words": 210,
+    "imgsNoAlt": 0
+  },
+  {
+    "path": "/team/inesistente",
+    "status": 404,
+    "location": null,
+    "xRobots": null,
+    "title": "Esperienze dal vivo a Torino | Black Bulls Lab",
+    "desc": "Format ed esperienze dal vivo in cui il pubblico cambia ciò che succede: serate pubbliche, eventi privati, aziende e location.",
+    "canonical": "https://blackbullslab.it",
+    "robots": "noindex",
+    "ogTitle": "Esperienze dal vivo a Torino | Black Bulls Lab",
+    "ogUrl": "https://blackbullslab.it",
+    "ogImage": "https://blackbullslab.it/images/brand/bg-hero-wide.webp",
+    "lang": null,
+    "h1": [],
+    "ld": [],
+    "internalLinks": 0,
+    "words": 2,
+    "imgsNoAlt": 0
+  },
+  {
+    "path": "/pagina-inesistente-404",
+    "status": 404,
+    "location": null,
+    "xRobots": null,
+    "title": "Esperienze dal vivo a Torino | Black Bulls Lab",
+    "desc": "Format ed esperienze dal vivo in cui il pubblico cambia ciò che succede: serate pubbliche, eventi privati, aziende e location.",
+    "canonical": "https://blackbullslab.it",
+    "robots": "noindex",
+    "ogTitle": "Esperienze dal vivo a Torino | Black Bulls Lab",
+    "ogUrl": "https://blackbullslab.it",
+    "ogImage": "https://blackbullslab.it/images/brand/bg-hero-wide.webp",
+    "lang": "it",
+    "h1": [
+      "ESPERIMENTO FALLITO."
+    ],
+    "ld": [
+      "Organization",
+      "WebSite"
+    ],
+    "internalLinks": 12,
+    "words": 141,
+    "imgsNoAlt": 0
+  }
+]

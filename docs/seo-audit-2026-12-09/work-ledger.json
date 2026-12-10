@@ -1,0 +1,24 @@
+{
+  "ledger_version": "1.0.0",
+  "title": "Audit SEO Black Bulls Lab — 2026-12-09",
+  "steps": [
+    {
+      "id": "markdown-coverage",
+      "path": "markdown-coverage.md",
+      "title": "Copertura Markdown e discovery LLM",
+      "status": "completed",
+      "owner": "Proprietario Black Bulls Lab",
+      "outcome": "Copertura 0/23; llms.txt presente ma non conforme; sitemap.md assente; piano in attesa di approvazione",
+      "sha256": "1c61f28bd533ce15b15afd451ffa88485cbbd368acd1a37b8b62ad545da2585a"
+    },
+    {
+      "id": "site-audit",
+      "path": "site-audit.md",
+      "title": "Audit SEO multi-lane",
+      "status": "provisional",
+      "owner": "Proprietario Black Bulls Lab",
+      "outcome": "14 risultati (F6 falso positivo). Corretti in locale F2–F5, F7–F13; F1 parziale (redirect nel codice, resta deploy e Search Console); F14 al proprietario",
+      "sha256": "16b8710cca3c3460df941ca2cdd784b54b4bacd575e3d8cf131d4b9d23fd782b"
+    }
+  ]
+}
