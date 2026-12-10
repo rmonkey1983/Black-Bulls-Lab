@@ -8,7 +8,8 @@ export const WA_MESSAGES = {
     corporate: "Ciao! Sto organizzando un evento aziendale per la mia azienda. Posso avere un preventivo?",
     goldenVoice: "Ciao! Vorrei informazioni su The Golden Voice, il concorso canoro in preparazione.",
     privati: "Ciao! Vorrei organizzare una festa privata. Posso avere un preventivo?",
-    compleanno: "Ciao! Vorrei organizzare una festa di compleanno con voi. Quante persone accettate?",
+    capodanno: "Ciao! Vorrei prenotare la Cena musicale di Capodanno del 31 dicembre all'XO di Via Po. Siamo in … persone.",
+    compleanno:"Ciao! Vorrei organizzare una festa di compleanno con voi. Quante persone accettate?",
 };
 
 export const buildWAUrl = (msg: string) =>

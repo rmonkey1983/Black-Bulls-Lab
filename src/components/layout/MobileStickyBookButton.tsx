@@ -16,8 +16,9 @@ export function MobileStickyBookButton() {
 
   const isPartnerPage = pathname === "/locali-partner";
   const isGoldenVoicePage = pathname === "/format/the-golden-voice";
-  const href = isPartnerPage ? "#proposta" : isGoldenVoicePage ? "#casting-form" : getQuoteHref(pathname);
-  const label = isPartnerPage ? "Proponi la tua location" : isGoldenVoicePage ? "Lascia il tuo interesse" : QUOTE_LABEL;
+  const isCapodannoPage = pathname === "/capodanno-torino";
+  const href = isPartnerPage ? "#proposta" : isGoldenVoicePage ? "#casting-form" : isCapodannoPage ? "#prenota" : getQuoteHref(pathname);
+  const label = isPartnerPage ? "Proponi la tua location" : isGoldenVoicePage ? "Lascia il tuo interesse" : isCapodannoPage ? "Prenota Capodanno" : QUOTE_LABEL;
 
   if (isBugiardoPage) {
     return (
