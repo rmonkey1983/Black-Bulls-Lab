@@ -22,8 +22,8 @@ const FLAGSHIP: FormatCard = {
 };
 
 const PROPRIETARY_FORMATS: FormatCard[] = [
-  { name: "Il PalQo", href: "/format/il-palqo", image: "/images/brand/bg-venue-crowd.webp", eyebrow: "Format proprietario", description: "Dinner & show live con stand-up, improvvisazione, conduzione e interazione con il pubblico.", detail: "Stand-up · improvvisazione · pubblico" },
-  { name: "The Golden Voice", href: "/format/the-golden-voice", image: "/images/brand/vibe-live-jazz.webp", eyebrow: "In preparazione", description: "Concorso canoro in fase di creazione. Date, sede e regolamento saranno comunicati quando saranno definiti.", detail: "Concorso canoro · non ancora disponibile", upcoming: true },
+  { name: "Il PalQo", href: "/format/il-palqo", image: "/images/format/il-palqo/serata-envy-torino.webp", eyebrow: "Format proprietario", description: "Dinner & show live con stand-up, improvvisazione, conduzione e interazione con il pubblico.", detail: "Stand-up · improvvisazione · pubblico" },
+  { name: "The Golden Voice", href: "/format/the-golden-voice", image: "/images/brand/bg-stage-lights.webp", eyebrow: "In preparazione", description: "Concorso canoro in fase di creazione. Date, sede e regolamento saranno comunicati quando saranno definiti.", detail: "Concorso canoro · non ancora disponibile", upcoming: true },
 ];
 
 const OTHER_FORMAT: FormatCard = {

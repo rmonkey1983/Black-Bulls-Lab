@@ -3,7 +3,7 @@
 import React, { useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { Search, ArrowLeft, Zap, ShieldCheck, Target } from "lucide-react";
+import { Search, ArrowLeft, ArrowRight, Zap, ShieldCheck, Target } from "lucide-react";
 import { gsap } from "gsap";
 import { useGSAP } from "@/hooks/useGSAP";
 import { useCinematic } from "@/hooks/useCinematic";
@@ -61,7 +61,7 @@ export function CenaConDelittoClient() {
         {/* Background Layer */}
         <div className="absolute inset-0 z-0">
           <Image
-            src="/images/brand/bg-venue-crowd.webp"
+            src="/images/brand/bg-stage-lights.webp"
             alt=""
             fill
             sizes="100vw"
@@ -110,7 +110,7 @@ export function CenaConDelittoClient() {
 
                 <div className="mystery-sub max-w-2xl mx-auto">
                     <p className="font-inter text-lg md:text-xl text-zinc-200 leading-relaxed">
-                        La verità è un’ombra: segui gli indizi tra una portata e l’altra <br className="hidden md:block" />
+                        Segui gli indizi tra una portata e l’altra <br className="hidden md:block" />
                         e ricostruisci il caso insieme al tuo tavolo.
                     </p>
                 </div>
@@ -155,6 +155,9 @@ title="UN CASO"
                     <p>
                         Osservi, ascolti, confronti le tue idee con gli altri e provi a ricostruire ciò che è accaduto.
                     </p>
+                    <Link href="/blog/dietro-le-quinte-cena-con-delitto" className="inline-flex min-h-11 items-center gap-2 font-syne text-xs font-bold uppercase tracking-[.12em] text-accent-gold hover:text-white">
+                        Dietro le quinte: come la progettiamo <ArrowRight size={15} aria-hidden="true" />
+                    </Link>
                 </div>
             </div>
 

@@ -43,18 +43,18 @@ export default async function SuccessPage(props: {
       <div className="min-h-screen bg-black text-white p-6 md:p-12 font-sans relative z-50 pt-32 flex flex-col items-center justify-center text-center">
         <style dangerouslySetInnerHTML={{ __html: `#preloader, .preloader, [class*="loader"], [id*="loader"] { display: none !important; visibility: hidden !important; opacity: 0 !important; pointer-events: none !important; } body { overflow: auto !important; }`}} />
         <div className="max-w-2xl space-y-8 animate-in fade-in slide-in-from-bottom-4 duration-1000">
-          <div className="w-24 h-24 bg-[#FFD700]/10 rounded-full flex items-center justify-center mx-auto border border-[#FFD700]/20">
+          <div className="w-24 h-24 bg-accent-gold/10 rounded-full flex items-center justify-center mx-auto border border-accent-gold/20">
             <span className="text-5xl">🏢</span>
           </div>
           <div className="space-y-4">
-            <h1 className="text-4xl md:text-6xl font-bold uppercase text-[#FFD700] tracking-tighter">Grazie!</h1>
+            <h1 className="text-4xl md:text-6xl font-bold uppercase text-accent-gold tracking-tighter">Grazie!</h1>
             <h2 className="text-xl md:text-2xl font-light text-zinc-400">Il tuo ordine corporate è stato confermato.</h2>
           </div>
           <p className="text-zinc-500 leading-relaxed max-w-md mx-auto">
             Riceverai una mail di riepilogo a breve. Il nostro team creativo ti contatterà per definire ogni dettaglio del tuo evento.
           </p>
           <div className="pt-8">
-            <Link href="/" className="bg-[#FFD700] text-black px-8 py-4 rounded-xl font-bold uppercase tracking-widest hover:bg-white transition">
+            <Link href="/" className="bg-accent-gold text-black px-8 py-4 font-bold uppercase tracking-widest hover:bg-white transition">
               Torna alla Home
             </Link>
           </div>
@@ -124,20 +124,20 @@ export default async function SuccessPage(props: {
       <div className="min-h-screen bg-black text-white p-6 md:p-12 font-sans relative z-50 pt-32">
         <div className="max-w-3xl mx-auto">
           <div className="text-center mb-16 mt-8">
-            <h1 className="text-4xl md:text-5xl font-bold mb-4 uppercase text-[#FFD700]">Acquisto Confermato</h1>
+            <h1 className="text-4xl md:text-5xl font-bold mb-4 uppercase text-accent-gold">Acquisto Confermato</h1>
             <p className="text-zinc-400 text-lg">Posti riservati per <strong>{event?.location_name || "Black Bulls Lab"}</strong>.</p>
           </div>
           <div className="space-y-6">
             <h2 className="text-2xl font-semibold uppercase">I tuoi Biglietti ({tickets.length})</h2>
             {tickets.map((ticket: Ticket, index: number) => (
               <div key={ticket.id} className="flex flex-col gap-2">
-                <div id={`ticket-${ticket.id}`} className="bg-zinc-950 border border-zinc-800 rounded-xl p-6 flex flex-col md:flex-row gap-8 items-center">
+                <div id={`ticket-${ticket.id}`} className="bg-zinc-950 border border-zinc-800 p-6 flex flex-col md:flex-row gap-8 items-center">
                   <div className="flex flex-col items-center gap-3 shrink-0">
                     <div className="w-32 h-32 bg-white rounded-lg p-2 flex items-center justify-center shadow-[0_0_20px_rgba(255,255,255,0.1)]">
                       <TicketQRCode ticketId={ticket.id} guestName={ticket.guest_name} />
                     </div>
                     {ticket.guest_name && (
-                      <span className="text-[10px] text-[#FFD700] font-bold uppercase tracking-widest text-center max-w-32 truncate">
+                      <span className="text-[10px] text-accent-gold font-bold uppercase tracking-widest text-center max-w-32 truncate">
                         {ticket.guest_name}
                       </span>
                     )}
@@ -145,7 +145,7 @@ export default async function SuccessPage(props: {
                   <div className="flex-1 text-center md:text-left">
                     <div className="text-xs text-zinc-500 mb-2 uppercase">Ingresso #{index + 1}</div>
                     {ticket.guest_name && (
-                      <div className="text-[#FFD700] font-black text-xl uppercase tracking-wide mb-1">{ticket.guest_name}</div>
+                      <div className="text-accent-gold font-black text-xl uppercase tracking-wide mb-1">{ticket.guest_name}</div>
                     )}
                     <h3 className="text-xl font-bold text-white mb-2">{event?.location_name || "Black Bulls Lab"}</h3>
                     <div className="inline-block bg-black px-4 py-2 mt-2 rounded-lg text-sm border border-zinc-800">

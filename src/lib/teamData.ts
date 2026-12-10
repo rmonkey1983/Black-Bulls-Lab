@@ -18,12 +18,12 @@ export const teamMembers: TeamMember[] = [
     {
         id: "julian",
         name: "Julian Halili",
-        role: "CEO & Founder",
-        bio: "L'architetto del Black Bulls Lab. Unisce l'organizzazione logistica alla cura ossessiva per l'esperienza immersiva, creando format scalabili e indimenticabili.",
-        fullBio: "Julian è il motore pulsante dietro il successo di Black Bulls Lab. Con un background solido nell'organizzazione di grandi eventi, ha fondato il Lab con l'unico obiettivo di ridefinire lo standard dei dinner show. La sua filosofia si basa sulla precisione micrometrica e sull'ossessione per il dettaglio, elementi che permettono di trasformare ogni semplice serata in un viaggio sensoriale indimenticabile per i gruppi e le aziende più esigenti.",
-        imageUrl: "/images/team/julian-halili.png",
+        role: "Fondatore e CEO",
+        bio: "Fondatore di Black Bulls Lab: progetta i format dal vivo del laboratorio e ne segue l'organizzazione a Torino e in Piemonte.",
+        fullBio: "Julian Halili ha fondato Black Bulls Lab a Torino per creare serate in cui il pubblico partecipa, invece di limitarsi a guardare.\n\nSi occupa dell'ideazione dei format e dell'organizzazione degli eventi: dal brief con il cliente alla scelta della location, fino alla regia della serata e al coordinamento delle persone coinvolte.",
+        imageUrl: "", // Nessuna foto reale disponibile: la pagina mostra le iniziali.
         socialUrl: "",
-        qualifiche: ["Event Management", "Business Design", "Luxury Hospitality", "Project Leadership"]
+        qualifiche: ["Organizzazione di eventi", "Business design", "Ospitalità di alta gamma", "Gestione di progetti"]
     },
     {
         id: "manuel",
@@ -53,7 +53,7 @@ export const teamMembers: TeamMember[] = [
         name: "Maurizio Percassi",
         role: "Stand-up Comedian, Improvvisatore & MC",
         bio: "Nato e cresciuto a Torino, Maurizio trasforma ogni vizio e situazione quotidiana in materiale comico. Un artista che unisce ritmo, presenza scenica e una sincerità disarmante.", 
-        fullBio: "Stand-up comedian e improvvisatore nato e cresciuto tra le strade di Torino, Maurizio Percassi è la prova vivente che la leggerezza è una cosa estremamente seria.\n\nLa sua è una comicità osservazionale pura: un viaggio attraverso i vizi, le situazioni imbarazzanti e quei pensieri inconfessabili che tutti noi facciamo, ma che solo lui ha il coraggio di urlare in un microfono. Maurizio scrive battute quotidianamente — spaziando dall'assurdo al quotidiano — guidato dalla convinzione che ridere di se stessi sia la forma più alta di intelligenza.\n\nMa Maurizio non è solo un uomo di parola. Il suo passato (e presente) si divide tra il bancone da barista e il palco da ballerino: un mix che gli ha conferito un ritmo e una presenza scenica fuori dal comune. Per lui, ogni incontro o imprevisto della vita è materiale fertile per lo show, rendendo l'interazione con il pubblico non un semplice contorno, ma il cuore pulsante di ogni sua performance.",
+        fullBio: "Stand-up comedian e improvvisatore nato e cresciuto tra le strade di Torino, Maurizio Percassi è la prova vivente che la leggerezza è una cosa estremamente seria.\n\nLa sua è una comicità osservazionale: parla di vizi, di situazioni imbarazzanti e di quei pensieri inconfessabili che tutti noi facciamo, ma che solo lui ha il coraggio di urlare in un microfono. Maurizio scrive battute quotidianamente — spaziando dall'assurdo al quotidiano — guidato dalla convinzione che ridere di se stessi sia la forma più alta di intelligenza.\n\nMa Maurizio non è solo un uomo di parola. Il suo passato (e presente) si divide tra il bancone da barista e il palco da ballerino: un mix che gli ha conferito un ritmo e una presenza scenica fuori dal comune. Per lui, ogni incontro o imprevisto della vita è materiale fertile per lo show, per questo l'interazione con il pubblico è una parte centrale dei suoi spettacoli.",
         formazione: [
             "Corso di Stand-up Comedy e Improvvisazione (Scuola Maigret e Magritte)",
             "Workshop intensivo con BeComedy",

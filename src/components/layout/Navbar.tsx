@@ -62,32 +62,32 @@ export default function Navbar() {
           onClick={() => setMenuOpen(false)}
         >
           <Image
-            src="/brand/bbl-logo-horizontal.webp"
+            src="/brand/bbl-logo-horizontal-transparent.webp"
             alt="Black Bulls Lab"
-            width={2149}
-            height={731}
+            width={951}
+            height={537}
             className="hidden lg:block w-[145px] h-auto object-contain"
             priority
           />
           <Image
-            src="/brand/bbl-monogram.webp"
+            src="/brand/bbl-monogram-transparent.webp"
             alt="Black Bulls Lab"
-            width={1254}
-            height={1254}
+            width={330}
+            height={531}
             className="block lg:hidden w-10 h-10 object-contain"
             priority
           />
         </Link>
 
         {/* Desktop Links */}
-        <ul className="hidden xl:flex items-center gap-4 2xl:gap-6 mx-auto min-w-0">
+        <ul className="hidden xl:flex items-center gap-3 2xl:gap-6 mx-auto px-4 min-w-0">
           {NAV_LINKS.map((link) => (
             <li key={link.href}>
               <Link
                 href={link.href}
                 suppressHydrationWarning
                 className={cn(
-                  "font-syne text-xs font-semibold uppercase tracking-[0.08em] transition-colors duration-300 hover:text-accent-gold relative group whitespace-nowrap",
+                  "font-syne text-[11px] 2xl:text-xs font-semibold uppercase tracking-[0.06em] 2xl:tracking-[0.08em] transition-colors duration-300 hover:text-accent-gold relative group whitespace-nowrap",
                   pathname === link.href
                     ? "text-accent-gold"
                     : "text-text-primary/85"
@@ -212,7 +212,7 @@ export default function Navbar() {
                 </a>
               </div>
               <span className="font-syne text-xs uppercase tracking-[0.1em] text-text-secondary/75 italic">
-                Cinematic Universe
+                Torino e Piemonte
               </span>
             </div>
           </div>

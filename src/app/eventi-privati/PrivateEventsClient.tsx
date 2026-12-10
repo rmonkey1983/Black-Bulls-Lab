@@ -52,7 +52,7 @@ export function PrivateEventsClient() {
   return (
     <div className="bg-black-pure text-text-primary">
       <section className="relative overflow-hidden border-b border-white/10">
-        <Image src="/images/brand/bg-hero-wide.webp" alt="" fill priority sizes="100vw" className="object-cover opacity-30" />
+        <Image src="/images/format/il-palqo/serata-envy-torino.webp" alt="" fill priority sizes="100vw" className="object-cover opacity-30" />
         <div className="absolute inset-0 bg-linear-to-t from-black-pure via-black-pure/70 to-black-pure/30" />
         <div className="relative z-10 w-full max-w-[1440px] mx-auto px-6 md:px-12 pt-32 pb-14 md:pt-40 md:pb-20">
           <p className="text-accent-gold text-xs uppercase tracking-[.2em] mb-5">Feste private · Torino e Piemonte</p>
@@ -111,7 +111,7 @@ export function PrivateEventsClient() {
         </div>
       </section>
 
-      <section className="border-y border-white/10 bg-black-elevated/25"><div className="max-w-[1440px] mx-auto px-6 md:px-12 py-16 md:py-24"><h2 className="font-serif text-3xl md:text-5xl mb-9 leading-[1.05]">Scegli da dove partire</h2><div className="grid md:grid-cols-2 gap-6">{PRIVATE_FORMATS.map((format) => <article key={format.name} className="border border-white/15 p-7 md:p-9"><h3 className="text-2xl">{format.name}</h3><p className="text-text-secondary leading-relaxed mt-4">{format.description}</p>{format.href ? <Link href={format.href} className="inline-flex min-h-11 items-center gap-2 mt-4 text-accent-gold font-syne text-xs font-bold uppercase tracking-[.12em] hover:text-white">Scopri il format <ArrowRight size={15} aria-hidden="true" /></Link> : <a href="#proposta" className="inline-flex min-h-11 items-center gap-2 mt-4 text-accent-gold font-syne text-xs font-bold uppercase tracking-[.12em] hover:text-white">Raccontaci la tua idea <ArrowRight size={15} aria-hidden="true" /></a>}</article>)}</div></div></section>
+      <section className="border-y border-white/10 bg-black-elevated/25"><div className="max-w-[1440px] mx-auto px-6 md:px-12 py-16 md:py-24"><h2 className="font-serif text-3xl md:text-5xl mb-9 leading-[1.05]">Scegli da dove partire</h2><div className="grid md:grid-cols-2 gap-6">{PRIVATE_FORMATS.map((format) => <article key={format.name} className="min-w-0 border border-white/15 p-6 md:p-9"><h3 className="text-xl sm:text-2xl [overflow-wrap:anywhere]">{format.name}</h3><p className="text-text-secondary leading-relaxed mt-4">{format.description}</p>{format.href ? <Link href={format.href} className="inline-flex min-h-11 items-center gap-2 mt-4 text-accent-gold font-syne text-xs font-bold uppercase tracking-[.12em] hover:text-white">Scopri il format <ArrowRight size={15} aria-hidden="true" /></Link> : <a href="#proposta" className="inline-flex min-h-11 items-center gap-2 mt-4 text-accent-gold font-syne text-xs font-bold uppercase tracking-[.12em] hover:text-white">Raccontaci la tua idea <ArrowRight size={15} aria-hidden="true" /></a>}</article>)}</div></div></section>
 
       <section className="bg-ivory text-black-pure">
         <div className="max-w-[1440px] mx-auto px-6 md:px-12 py-16 md:py-24">

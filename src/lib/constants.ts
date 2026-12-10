@@ -42,6 +42,7 @@ export const SOCIAL_LINKS = {
 export const NAV_LINKS = [
     { label: "Esperienze", href: "/format" },
     { label: "A cena con il bugiardo", href: "/format/a-cena-con-il-bugiardo" },
+    { label: "Calendario", href: "/calendario" },
     { label: "Aziende", href: "/eventi-aziendali" },
     { label: "Locali & Partner", href: "/locali-partner" },
     { label: "Eventi Privati", href: "/eventi-privati" },
@@ -67,7 +68,7 @@ export const EXPERIMENTS = [
         href: "/format/il-palqo", 
         subtitle: "Dinner & show live con stand-up e improvvisazione.",
         desc: "Format live con conduzione e interazione del pubblico",
-        image: "/images/brand/bg-venue-crowd.webp",
+        image: "/images/format/il-palqo/serata-envy-torino.webp",
         badge: "Format BBL"
     },
     { 
@@ -85,41 +86,12 @@ export const EXPERIMENTS = [
         href: "/format/the-golden-voice", 
         subtitle: "Concorso canoro in fase di creazione.",
         desc: "Concorso canoro in preparazione",
-        image: "/images/brand/vibe-live-jazz.webp",
+        image: "/images/brand/bg-stage-lights.webp",
         badge: "In preparazione",
         upcoming: true
     }
 ];
 
-/**
- * SERVICE EXPERIENCES
- */
-export const SERVICE_EXPERIENCES = [
-    {
-        id: "date-pubbliche",
-        category: "B2C / Privati",
-        title: "Date Pubbliche",
-        description: "Partecipa alle nostre serate programmate a Torino. Prenota i tuoi biglietti singoli per cene spettacolo e giochi di ruolo interattivi.",
-        image: "/images/brand/bg-hero-wide.webp",
-        href: "/calendario",
-    },
-    {
-        id: "feste-private",
-        category: "B2C / Feste",
-        title: "Feste Private",
-        description: "Compleanni, feste di laurea ed eventi privati. Organizza una cena spettacolo investigativa o un gioco di ruolo esclusivo solo per te e i tuoi ospiti.",
-        image: "/images/brand/bg-stage-lights.webp",
-        href: "/eventi-privati",
-    },
-    {
-        id: "corporate-experience",
-        category: "B2B / Aziende",
-        title: "Eventi Aziendali",
-        description: "Team building d'avanguardia ed eventi corporate per brand visionari. Progettiamo il coinvolgimento della cultura aziendale attraverso il gioco.",
-        image: "/images/brand/bg-venue-crowd.webp",
-        href: "/eventi-aziendali",
-    }
-];
 
 /**
  * TECHNICAL CONFIG
@@ -129,4 +101,3 @@ export const SERVICE_EXPERIENCES = [
  * ASSETS
  */
 export const LOGO_PATH = "/brand/bbl-logo-horizontal.webp";
-export const FALLBACK_IMAGE = "/lab_menu.webp";

@@ -131,7 +131,7 @@ export function ContattiClient() {
         {/* Background Layer */}
         <div className="absolute inset-0 z-0 overflow-hidden">
           <Image
-            src="/images/brand/bg-hero-wide.webp"
+            src="/images/brand/bg-stage-lights.webp"
             alt=""
             fill
             sizes="100vw"

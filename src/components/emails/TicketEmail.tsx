@@ -25,6 +25,6 @@ export const TicketEmail: React.FC<Readonly<TicketEmailProps>> = ({
     <a href={successUrl} style={{ background: '#FFD700', color: '#000', padding: '12px 24px', textDecoration: 'none', fontWeight: 'bold', borderRadius: '5px' }}>
       VISUALIZZA BIGLIETTI
     </a>
-    <p style={{ marginTop: '40px', fontSize: '12px', color: '#666' }}>Black Bulls Lab - Creatori di Emozioni</p>
+    <p style={{ marginTop: '40px', fontSize: '12px', color: '#666' }}>Black Bulls Lab · Torino</p>
   </div>
 );

@@ -26,27 +26,27 @@ export function GoldenVoiceForm() {
 
     if (message?.type === 'success') {
         return (
-            <div className="bg-white/5 border border-white/10 p-8 md:p-12 rounded-2xl text-center">
+            <div className="border border-white/15 bg-black-elevated/25 p-6 sm:p-8 md:p-12 text-center">
                 <div className="w-20 h-20 bg-green-500/20 rounded-full flex items-center justify-center mx-auto mb-6">
                     <CheckCircle2 className="text-green-500 w-10 h-10" />
                 </div>
-                <h3 className="text-3xl font-bold text-white mb-4 uppercase tracking-wider">Candidatura Ricevuta</h3>
+                <h3 className="font-serif text-3xl leading-[1.05] text-white mb-4">Richiesta ricevuta</h3>
                 <p className="text-gray-400 mb-8 max-w-md mx-auto">
-                    Grazie per aver inviato il tuo materiale! Il nostro team di selezione lo valuterà e ti contatterà presto.
+                    Grazie! Ti ricontattiamo quando date, sede e regolamento del concorso saranno definiti.
                 </p>
             </div>
         );
     }
 
     return (
-        <div className="bg-white/5 border border-white/10 p-8 md:p-12 rounded-2xl relative overflow-hidden">
+        <div className="border border-white/15 bg-black-elevated/25 p-6 sm:p-8 md:p-12 relative overflow-hidden">
             {/* Background Accent */}
             <div className="absolute top-0 right-0 w-[300px] h-[300px] bg-gold/5 rounded-full blur-[100px] -translate-y-1/2 translate-x-1/2 pointer-events-none" />
 
             <div className="text-center mb-10 relative z-10">
                 <Mic2 className="mx-auto text-gold mb-4" size={40} />
-                <h3 className="text-3xl lg:text-4xl font-bold text-white mb-2 uppercase tracking-wide">Sali sul palco del Lab</h3>
-                <p className="text-zinc-300">Il tuo posto sul palco ti aspetta. Candidati ora: selezioniamo solo le voci più autentiche per l&apos;evento dell&apos;anno.</p>
+                <h3 className="font-serif text-3xl lg:text-4xl leading-[1.05] text-white mb-3">Lascia il tuo interesse</h3>
+                <p className="text-zinc-300">Lasciaci i tuoi dati e un brano: ti ricontattiamo quando date, sede e regolamento del concorso saranno definiti.</p>
             </div>
 
             <form onSubmit={handleSubmit} className="relative z-10 space-y-6">
@@ -64,7 +64,7 @@ export function GoldenVoiceForm() {
                             name="name"
                             required
                             disabled={loading}
-                            className="w-full bg-black/50 border border-white/10 rounded-none px-4 py-3 text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-yellow-500/50 focus:border-gold transition-colors disabled:opacity-50"
+                            className="w-full bg-black/50 border border-white/10 rounded-none px-4 py-3 text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold/50 focus:border-gold transition-colors disabled:opacity-50"
                             placeholder="Mario Rossi"
                         />
                     </div>
@@ -76,7 +76,7 @@ export function GoldenVoiceForm() {
                             name="email"
                             required
                             disabled={loading}
-                            className="w-full bg-black/50 border border-white/10 rounded-none px-4 py-3 text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-yellow-500/50 focus:border-gold transition-colors disabled:opacity-50"
+                            className="w-full bg-black/50 border border-white/10 rounded-none px-4 py-3 text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold/50 focus:border-gold transition-colors disabled:opacity-50"
                             placeholder="mario@example.com"
                         />
                     </div>
@@ -91,7 +91,7 @@ export function GoldenVoiceForm() {
                             name="phone"
                             required
                             disabled={loading}
-                            className="w-full bg-black/50 border border-white/10 rounded-none px-4 py-3 text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-yellow-500/50 focus:border-gold transition-colors disabled:opacity-50"
+                            className="w-full bg-black/50 border border-white/10 rounded-none px-4 py-3 text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold/50 focus:border-gold transition-colors disabled:opacity-50"
                             placeholder="+39 333 1234567"
                         />
                     </div>
@@ -102,7 +102,7 @@ export function GoldenVoiceForm() {
                             id="age"
                             name="age"
                             disabled={loading}
-                            className="w-full bg-black/50 border border-white/10 rounded-none px-4 py-3 text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-yellow-500/50 focus:border-gold transition-colors disabled:opacity-50"
+                            className="w-full bg-black/50 border border-white/10 rounded-none px-4 py-3 text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold/50 focus:border-gold transition-colors disabled:opacity-50"
                             placeholder="25"
                         />
                     </div>
@@ -116,7 +116,7 @@ export function GoldenVoiceForm() {
                         name="signature_song"
                         required
                         disabled={loading}
-                        className="w-full bg-black/50 border border-white/10 rounded-none px-4 py-3 text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-yellow-500/50 focus:border-gold transition-colors disabled:opacity-50"
+                        className="w-full bg-black/50 border border-white/10 rounded-none px-4 py-3 text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold/50 focus:border-gold transition-colors disabled:opacity-50"
                         placeholder="Es. Sognami - Biagio Antonacci"
                     />
                 </div>
@@ -128,7 +128,7 @@ export function GoldenVoiceForm() {
                         id="media_link"
                         name="media_link"
                         disabled={loading}
-                        className="w-full bg-black/50 border border-white/10 rounded-none px-4 py-3 text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-yellow-500/50 focus:border-gold transition-colors disabled:opacity-50"
+                        className="w-full bg-black/50 border border-white/10 rounded-none px-4 py-3 text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold/50 focus:border-gold transition-colors disabled:opacity-50"
                         placeholder="https://youtu.be/..."
                     />
                 </div>
@@ -143,7 +143,7 @@ export function GoldenVoiceForm() {
                     <button
                         type="submit"
                         disabled={loading}
-                        className="flex items-center gap-3 px-12 py-4 bg-gold text-black font-bold uppercase tracking-widest hover:bg-white transition duration-300 disabled:opacity-50 disabled:cursor-not-allowed"
+                        className="inline-flex min-h-12 w-full sm:w-auto items-center justify-center gap-3 bg-accent-gold px-7 py-4 font-syne text-xs font-bold uppercase tracking-[.12em] text-black-pure hover:bg-white disabled:opacity-50 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
                     >
                         {loading ? "IN INVIO..." : "INVIA"} <ArrowLeft className="rotate-180" size={18} />
                     </button>

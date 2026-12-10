@@ -18,10 +18,10 @@ export default function Footer() {
           <div className="lg:col-span-4 space-y-8">
             <Link href="/" aria-label="Black Bulls Lab — Home" suppressHydrationWarning className="block">
               <Image
-                src="/brand/bbl-logo-horizontal.webp"
+                src="/brand/bbl-logo-horizontal-transparent.webp"
                 alt="Black Bulls Lab"
-                width={2149}
-                height={731}
+                width={951}
+                height={537}
                 className="w-[140px] md:w-[160px] h-auto object-contain"
               />
             </Link>
@@ -45,6 +45,7 @@ export default function Footer() {
                 <li><Link href="/eventi-aziendali" className="font-syne text-sm font-medium uppercase tracking-[0.04em] text-text-secondary hover:text-accent-gold transition-colors duration-300">Aziende</Link></li>
                 <li><Link href="/locali-partner" className="font-syne text-sm font-medium uppercase tracking-[0.04em] text-text-secondary hover:text-accent-gold transition-colors duration-300">Locali &amp; Partner</Link></li>
                 <li><Link href="/eventi-privati" className="font-syne text-sm font-medium uppercase tracking-[0.04em] text-text-secondary hover:text-accent-gold transition-colors duration-300">Eventi Privati</Link></li>
+                <li><Link href="/capodanno-torino" className="font-syne text-sm font-medium uppercase tracking-[0.04em] text-text-secondary hover:text-accent-gold transition-colors duration-300">Capodanno 2027</Link></li>
               </ul>
             </div>
             <div className="space-y-8">

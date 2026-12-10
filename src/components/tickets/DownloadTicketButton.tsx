@@ -41,9 +41,9 @@ export function DownloadTicketButton({ ticketId }: DownloadTicketButtonProps) {
       `}} />
       <button
         onClick={handleDownload}
-        className="mt-4 w-full md:w-auto flex items-center justify-center gap-2 px-6 py-3 bg-zinc-900 hover:bg-zinc-800 text-white border border-zinc-800 rounded-xl transition-colors text-sm font-medium uppercase tracking-wider"
+        className="mt-4 w-full md:w-auto flex items-center justify-center gap-2 px-6 py-3 bg-zinc-900 hover:bg-zinc-800 text-white border border-zinc-800 transition-colors text-sm font-medium uppercase tracking-wider"
       >
-        <Download size={16} className="text-[#FFD700]" />
+        <Download size={16} className="text-accent-gold" />
         Scarica Biglietto
       </button>
     </>

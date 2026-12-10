@@ -61,7 +61,7 @@ export function TheGoldenVoiceClient() {
         {/* Background Layer */}
         <div className="absolute inset-0 z-0">
           <Image
-            src="/images/brand/service-performance.webp"
+            src="/images/brand/bg-stage-lights.webp"
             alt=""
             fill
             sizes="100vw"
@@ -102,9 +102,9 @@ export function TheGoldenVoiceClient() {
                     <span className="reveal-golden inline-block px-4 py-1 border border-accent-gold/20 text-accent-gold text-[10px] font-bold uppercase tracking-[0.6em] bg-accent-gold/5 backdrop-blur-md">
                         Concorso canoro · In preparazione
                     </span>
-                    <h1 className="golden-title font-serif text-[clamp(3rem,10vw,12rem)] leading-[0.95] tracking-[-0.02em] text-text-primary flex flex-col">
-                        <span className="block">Ogni voce</span>
-                        <span className="block text-accent-gold italic">lascia il segno.</span>
+                    <h1 className="golden-title font-serif text-[clamp(2.5rem,7vw,7rem)] leading-[0.95] tracking-[-0.02em] text-text-primary flex flex-col">
+                        <span className="block">The Golden Voice</span>
+                        <span className="block text-accent-gold italic">concorso canoro a Torino.</span>
                     </h1>
                 </div>
 
@@ -158,7 +158,7 @@ title="CONCORSO"
             <div className="relative aspect-square">
                 <PremiumCard className="h-full">
                     <Image 
-                        src="/images/brand/service-performance.webp"
+                        src="/images/brand/bg-stage-lights.webp"
                         alt=""
                         fill
                         sizes="(max-width: 1024px) 100vw, 50vw"
@@ -219,7 +219,7 @@ title="A CHE PUNTO"
                 <div className="space-y-16">
                     <div className="space-y-8">
                         <span className="text-accent-gold font-bold text-[10px] uppercase tracking-[0.8em]">Per chi canta</span>
-                        <h2 className="font-syne font-bold leading-[0.85] tracking-tighter uppercase text-text-primary text-5xl md:text-[5vw]">
+                        <h2 className="font-serif leading-[0.95] text-text-primary text-4xl md:text-6xl">
                             Lascia il tuo <br /><span className="text-accent-gold italic">interesse.</span>
                         </h2>
                         <p className="text-text-secondary/60 font-inter text-xl leading-relaxed max-w-lg">
@@ -254,13 +254,13 @@ title="A CHE PUNTO"
           <div className="absolute inset-0 bg-[url('/noise.webp')] mix-blend-overlay" />
         </div>
         <div className="container-narrow space-y-16 relative z-10">
-          <h2 className="font-syne text-6xl md:text-9xl font-bold uppercase tracking-tighter leading-[0.8]">
-            ENTRA <br /> SOTTO I <span className="bg-black-pure text-accent-gold px-4">RIFLETTORI.</span>
+          <h2 className="font-serif text-4xl sm:text-5xl md:text-7xl leading-[0.95]">
+            ENTRA <br /> SOTTO I <span className="bg-black-pure text-accent-gold px-3 inline-block">RIFLETTORI.</span>
           </h2>
           <div className="pt-12">
             <Link 
               href="#casting-form"
-              className="inline-flex items-center gap-8 px-16 py-8 bg-black-pure text-accent-gold text-xl font-black uppercase tracking-widest hover:bg-white hover:text-black-pure transition-[background-color,color] duration-500 rounded-full"
+              className="inline-flex min-h-12 items-center justify-center gap-3 bg-black-pure px-7 py-4 font-syne text-xs font-bold uppercase tracking-[.12em] text-accent-gold hover:bg-white hover:text-black-pure focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-black-pure"
             >
               LASCIA IL TUO INTERESSE
             </Link>

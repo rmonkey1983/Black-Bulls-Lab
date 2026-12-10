@@ -100,13 +100,13 @@ export function EventDetailBookingForm({
   };
 
   const inputClass =
-    "w-full bg-zinc-900 border border-zinc-800 rounded-xl px-4 py-3 text-white placeholder:text-zinc-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-yellow-500/50 focus:border-[#FFD700] focus:ring-1 focus:ring-[#FFD700]/20 transition duration-200 text-sm";
+    "w-full bg-zinc-900 border border-zinc-800 px-4 py-3 text-white placeholder:text-zinc-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold/50 focus:border-accent-gold focus:ring-1 focus:ring-accent-gold/20 transition duration-200 text-sm";
   const labelClass =
     "block text-[10px] font-bold uppercase tracking-[0.2em] text-zinc-500 mb-1.5";
 
   if (isSoldOut) {
     return (
-      <div className="bg-zinc-950 border border-zinc-800 rounded-2xl p-8 text-center">
+      <div className="bg-zinc-950 border border-zinc-800 p-8 text-center">
         <div className="w-16 h-16 bg-red-500/10 border border-red-500/20 rounded-full flex items-center justify-center mx-auto mb-4">
           <Users size={28} className="text-red-400" />
         </div>
@@ -123,7 +123,7 @@ export function EventDetailBookingForm({
   return (
     <form onSubmit={handleSubmit} className="space-y-6">
       {/* Ticket Counter */}
-      <div className="bg-zinc-950 border border-zinc-800 rounded-2xl p-6">
+      <div className="bg-zinc-950 border border-zinc-800 p-6">
         <p className={labelClass}>Numero di biglietti</p>
         <div className="flex items-center gap-4 mt-1">
           <button
@@ -131,7 +131,7 @@ export function EventDetailBookingForm({
             onClick={() => handleQuantityChange(-1)}
             disabled={quantity <= 1}
             aria-label="Riduci quantità"
-            className="w-11 h-11 rounded-full border border-zinc-700 flex items-center justify-center text-zinc-300 hover:border-[#FFD700] hover:text-[#FFD700] disabled:opacity-30 disabled:cursor-not-allowed transition-colors"
+            className="w-11 h-11 rounded-full border border-zinc-700 flex items-center justify-center text-zinc-300 hover:border-accent-gold hover:text-accent-gold disabled:opacity-30 disabled:cursor-not-allowed transition-colors"
           >
             <Minus size={16} />
           </button>
@@ -143,7 +143,7 @@ export function EventDetailBookingForm({
             onClick={() => handleQuantityChange(1)}
             disabled={quantity >= maxSlots}
             aria-label="Aumenta quantità"
-            className="w-11 h-11 rounded-full border border-zinc-700 flex items-center justify-center text-zinc-300 hover:border-[#FFD700] hover:text-[#FFD700] disabled:opacity-30 disabled:cursor-not-allowed transition-colors"
+            className="w-11 h-11 rounded-full border border-zinc-700 flex items-center justify-center text-zinc-300 hover:border-accent-gold hover:text-accent-gold disabled:opacity-30 disabled:cursor-not-allowed transition-colors"
           >
             <Plus size={16} />
           </button>
@@ -158,7 +158,7 @@ export function EventDetailBookingForm({
             Totale
           </span>
           <div className="text-right">
-            <span className="text-3xl font-bold text-[#FFD700]">
+            <span className="text-3xl font-bold text-accent-gold">
               {formatPrice(totalPrice)}
             </span>
             {quantity > 1 && (
@@ -171,8 +171,8 @@ export function EventDetailBookingForm({
       </div>
 
       {/* Main Guest Details */}
-      <div className="bg-zinc-950 border border-zinc-800 rounded-2xl p-6 space-y-4">
-        <h3 className="text-xs font-bold uppercase tracking-[0.25em] text-[#FFD700] mb-4 flex items-center gap-2">
+      <div className="bg-zinc-950 border border-zinc-800 p-6 space-y-4">
+        <h3 className="text-xs font-bold uppercase tracking-[0.25em] text-accent-gold mb-4 flex items-center gap-2">
           <User size={14} /> Dati Acquirente Principale
         </h3>
 
@@ -243,8 +243,8 @@ export function EventDetailBookingForm({
 
       {/* Additional Guests — appear dynamically when quantity > 1 */}
       {quantity > 1 && (
-        <div className="bg-zinc-950 border border-zinc-800 rounded-2xl p-6 space-y-4">
-          <h3 className="text-xs font-bold uppercase tracking-[0.25em] text-[#FFD700] mb-4 flex items-center gap-2">
+        <div className="bg-zinc-950 border border-zinc-800 p-6 space-y-4">
+          <h3 className="text-xs font-bold uppercase tracking-[0.25em] text-accent-gold mb-4 flex items-center gap-2">
             <Users size={14} /> Nomi degli Altri Ospiti
           </h3>
           {Array.from({ length: quantity - 1 }).map((_, i) => (
@@ -266,8 +266,8 @@ export function EventDetailBookingForm({
       )}
 
       {/* Allergies */}
-      <div className="bg-zinc-950 border border-zinc-800 rounded-2xl p-6">
-        <h3 className="text-xs font-bold uppercase tracking-[0.25em] text-[#FFD700] mb-4 flex items-center gap-2">
+      <div className="bg-zinc-950 border border-zinc-800 p-6">
+        <h3 className="text-xs font-bold uppercase tracking-[0.25em] text-accent-gold mb-4 flex items-center gap-2">
           <UtensilsCrossed size={14} /> Allergie &amp; Note Chef
         </h3>
         <label htmlFor="allergies" className={labelClass}>
@@ -287,16 +287,16 @@ export function EventDetailBookingForm({
       </div>
 
       {/* Data Consent */}
-      <div className="bg-zinc-950 border border-zinc-800 rounded-2xl p-5 flex items-start gap-3">
+      <div className="bg-zinc-950 border border-zinc-800 p-5 flex items-start gap-3">
         <input 
           type="checkbox" 
           id="dataConsent" 
           checked={dataConsent}
           onChange={(e) => setDataConsent(e.target.checked)}
-          className="mt-1 w-4 h-4 rounded border-zinc-700 bg-zinc-900 text-[#FFD700] focus:ring-[#FFD700] focus:ring-offset-black cursor-pointer"
+          className="mt-1 w-4 h-4 rounded border-zinc-700 bg-zinc-900 text-accent-gold focus:ring-accent-gold focus:ring-offset-black cursor-pointer"
         />
         <label htmlFor="dataConsent" className="text-xs text-zinc-400 leading-relaxed cursor-pointer select-none">
-          Acconsento al trattamento dei miei dati personali per la gestione della prenotazione, nel rispetto della <a href="/privacy-policy" target="_blank" rel="noreferrer" className="text-[#FFD700] hover:underline">Privacy Policy</a>. *
+          Acconsento al trattamento dei miei dati personali per la gestione della prenotazione, nel rispetto della <a href="/privacy-policy" target="_blank" rel="noreferrer" className="text-accent-gold hover:underline">Privacy Policy</a>. *
         </label>
       </div>
 
@@ -305,7 +305,7 @@ export function EventDetailBookingForm({
         <div
           role="alert"
           aria-live="polite"
-          className="bg-red-500/10 border border-red-500/30 rounded-xl px-4 py-3 text-red-400 text-sm font-medium"
+          className="bg-red-500/10 border border-red-500/30 px-4 py-3 text-red-400 text-sm font-medium"
         >
           {error}
         </div>
@@ -316,7 +316,7 @@ export function EventDetailBookingForm({
         type="submit"
         disabled={isLoading || !dataConsent}
 
-        className="w-full py-5 bg-[#FFD700] text-black font-bold text-sm uppercase tracking-[0.25em] rounded-xl hover:bg-white transition duration-300 disabled:opacity-60 disabled:cursor-not-allowed flex items-center justify-center gap-3 shadow-lg shadow-[#FFD700]/10"
+        className="w-full py-5 bg-accent-gold text-black font-bold text-sm uppercase tracking-[0.25em] hover:bg-white transition duration-300 disabled:opacity-60 disabled:cursor-not-allowed flex items-center justify-center gap-3 shadow-lg shadow-accent-gold/10"
       >
         {isLoading ? (
           <>

@@ -58,7 +58,7 @@ export function TalentsClient() {
             <section className="relative min-h-screen pt-40 pb-20 lg:py-32 w-full overflow-hidden flex items-center justify-center">
                 <div className="absolute inset-0 z-0">
                     <Image
-                        src="/images/brand/service-performance.webp"
+                        src="/images/brand/bg-stage-lights.webp"
                         alt="Join the Lab Cast"
                         fill
                         sizes="100vw"
@@ -105,14 +105,14 @@ export function TalentsClient() {
 
                         <div className="talent-sub max-w-2xl mx-auto">
                             <p className="font-inter text-lg md:text-2xl text-text-secondary font-light leading-relaxed uppercase tracking-[0.2em] opacity-60">
-                                Non cerchiamo semplici esecutori. <br />
-                                Cerchiamo chi non ha paura di rompere gli schemi.
+                                Sei un artista, un performer o un tecnico <br />
+                                e vuoi lavorare ai nostri format dal vivo?
                             </p>
                         </div>
 
                         <div className="pt-12 flex flex-col sm:flex-row items-center justify-center gap-8">
                             <PrimaryButton href="#roles-grid" size="lg" className="w-full sm:w-auto min-w-[280px]">
-                                SCOPRI LE POSIZIONI
+                                CON CHI COLLABORIAMO
                             </PrimaryButton>
                         </div>
                     </div>
@@ -134,13 +134,13 @@ export function TalentsClient() {
             <section className="reveal-talent section-padding-huge bg-black-pure border-y border-white/5">
                 <div className="container-narrow text-center space-y-16">
                     <SectionHeading 
-                        title="SFIDA"
-                        highlight="IL SISTEMA"
-                        subtitle="La Nostra Filosofia"
+                        title="IL PUBBLICO"
+                        highlight="AL CENTRO"
+                        subtitle="Come lavoriamo"
                         align="center"
                     />
                     <p className="font-inter text-xl md:text-3xl text-text-secondary/60 font-light leading-relaxed italic">
-                        &quot;L&apos;intrattenimento è un&apos;arma di coinvolgimento di massa. Il nostro cast è il cuore pulsante di questa rivoluzione.&quot;
+                        Nei nostri format chi è sul palco lavora con il pubblico: conduce, ascolta, improvvisa e lascia spazio alle persone in sala.
                     </p>
                 </div>
             </section>
@@ -150,19 +150,19 @@ export function TalentsClient() {
                 <div className="container-max">
                     <div className="mb-32 text-center">
                         <SectionHeading 
-                          title="POSIZIONI"
-                          highlight="APERTE"
-                          subtitle="Selezioniamo Eccellenze"
+                          title="SE LAVORI"
+                          highlight="IN QUESTI AMBITI"
+                          subtitle="Scrivici"
                           align="center"
                         />
                     </div>
 
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
                         {[
-                            { role: "Performer", icon: Mic, desc: "Cantanti, attori, performer immersivi." },
-                            { role: "Chef", icon: Utensils, desc: "Cucina sperimentale e dinner show." },
-                            { role: "Bartender", icon: GlassWater, desc: "Mixology, Alchimia & Servizio Premium." },
-                            { role: "Technician", icon: Zap, desc: "Regia Luci, Audio & Show Control." },
+                            { role: "Performer", icon: Mic, desc: "Cantanti, attori, comici e improvvisatori." },
+                            { role: "Chef", icon: Utensils, desc: "Cucina per cene con spettacolo." },
+                            { role: "Bartender", icon: GlassWater, desc: "Bar e servizio durante le serate." },
+                            { role: "Tecnico", icon: Zap, desc: "Luci, audio e regia tecnica." },
                         ].map((item) => (
                             <PremiumCard key={item.role} className="p-12 border border-white/5 bg-white/1 hover:border-accent-gold/20 transition-[border-color,box-shadow] duration-700 text-center flex flex-col items-center gap-8">
                                 <div className="w-16 h-16 rounded-full border border-accent-gold/10 flex items-center justify-center text-accent-gold group-hover:scale-110 transition-transform duration-700">
@@ -185,7 +185,7 @@ export function TalentsClient() {
                 </div>
                 <div className="container-narrow space-y-16 relative z-10">
                     <h2 className="font-syne text-6xl md:text-9xl font-bold uppercase tracking-tighter leading-[0.8]">
-                        DIVENTA <br /> <span className="bg-black-pure text-accent-gold px-4">L&apos;IMPATTO.</span>
+                        LAVORA <br /> <span className="bg-black-pure text-accent-gold px-4">CON NOI.</span>
                     </h2>
                     <div className="pt-12">
                         <Link 
@@ -196,7 +196,7 @@ export function TalentsClient() {
                         </Link>
                     </div>
                     <p className="font-syne text-[10px] uppercase tracking-[0.6em] font-black opacity-40">
-                        Selezioni limitate // Solo per menti creative
+                        Black Bulls Lab · Torino
                     </p>
                 </div>
             </section>

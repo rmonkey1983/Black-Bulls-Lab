@@ -39,16 +39,16 @@ export function BlogList({ posts }: BlogListProps) {
   return (
     <div className="space-y-12">
       {/* Filters */}
-      <div className="flex flex-wrap justify-center gap-4">
+      <div className="flex flex-wrap gap-3">
         {CATEGORIES.map((cat) => (
           <button
             key={cat.id}
             onClick={() => setSelectedCategory(cat.id)}
             className={cn(
-              "px-6 py-2 rounded-full font-heading text-xs uppercase tracking-widest font-bold transition duration-300 border",
+              "min-h-11 px-5 py-2 border font-syne text-xs font-bold uppercase tracking-[.12em] transition-colors duration-300",
               selectedCategory === cat.id
-                ? "bg-yellow-500 border-yellow-500 text-black shadow-[0_0_20px_rgba(234,179,8,0.3)]"
-                : "bg-white/5 border-white/10 text-zinc-400 hover:border-white/30 hover:text-white"
+                ? "bg-accent-gold border-accent-gold text-black-pure"
+                : "border-white/15 text-white/80 hover:border-accent-gold hover:text-accent-gold"
             )}
           >
             {cat.label}
@@ -95,7 +95,7 @@ export function BlogList({ posts }: BlogListProps) {
                 </div>
 
                 <div className="space-y-2">
-                  <h3 className="font-heading text-xl font-bold uppercase text-white group-hover:text-accent-gold transition-colors leading-tight line-clamp-2">
+                  <h3 className="font-serif text-2xl text-white group-hover:text-accent-gold transition-colors leading-tight line-clamp-2">
                     {post.title}
                   </h3>
                   <p className="font-sans text-zinc-400 text-sm font-light leading-relaxed text-pretty line-clamp-2">
@@ -129,7 +129,7 @@ export function BlogList({ posts }: BlogListProps) {
           </p>
           <button
             onClick={() => setSelectedCategory("all")}
-            className="text-yellow-500 font-heading text-xs uppercase tracking-widest font-bold underline underline-offset-4"
+            className="text-accent-gold font-syne text-xs uppercase tracking-[.12em] font-bold underline underline-offset-4"
           >
             Torna a tutti gli articoli
           </button>

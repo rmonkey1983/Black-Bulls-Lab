@@ -5,9 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useGSAP } from "@/hooks/useGSAP";
 import { gsap } from "gsap";
-import { PrimaryButton } from "@/components/ui/PrimaryButton";
-import { SecondaryButton } from "@/components/ui/SecondaryButton";
-import { ArrowLeft, Instagram, Star, Award, BookOpen } from "lucide-react";
+import { ArrowLeft, ArrowRight, Instagram, Star, Award, BookOpen } from "lucide-react";
 import { CONTACT_WHATSAPP } from "@/lib/constants";
 import { TeamMember } from "@/lib/teamData";
 
@@ -50,8 +48,8 @@ export function TeamMemberClient({ member }: TeamMemberClientProps) {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20">
           {/* Left Column: Image Centerpiece */}
           <div className="lg:col-span-5 profile-content">
-            <div className="relative aspect-4/5 rounded-xl overflow-hidden border border-white/5 shadow-2xl group bg-zinc-900 flex items-center justify-center">
-              {!imageError ? (
+            <div className="relative aspect-4/5 overflow-hidden border border-white/15 group bg-black-elevated flex items-center justify-center">
+              {!imageError && member.imageUrl ? (
                 <Image
                   src={member.imageUrl}
                   alt={member.name}
@@ -64,11 +62,11 @@ export function TeamMemberClient({ member }: TeamMemberClientProps) {
                   sizes="(max-width: 1024px) 100vw, 40vw"
                 />
               ) : (
-                <div className="flex flex-col items-center justify-center p-8 text-center bg-zinc-900 w-full h-full">
-                  <div className="w-20 h-20 rounded-full border border-yellow-500/20 flex items-center justify-center mb-4">
-                    <span className="font-heading text-3xl text-yellow-500">{member.name[0]}</span>
+                <div className="flex flex-col items-center justify-center p-8 text-center bg-black-elevated w-full h-full">
+                  <div className="w-20 h-20 rounded-full border border-accent-gold/20 flex items-center justify-center mb-4">
+                    <span className="font-serif text-3xl text-accent-gold">{member.name[0]}</span>
                   </div>
-                  <span className="font-heading text-xl text-white/50 uppercase tracking-widest">{member.name}</span>
+                  <span className="font-serif text-xl text-white/50">{member.name}</span>
                 </div>
               )}
               <div className="absolute inset-0 bg-linear-to-t from-black/60 via-transparent to-transparent opacity-60 pointer-events-none" />
@@ -80,16 +78,11 @@ export function TeamMemberClient({ member }: TeamMemberClientProps) {
             <div className="space-y-8">
               {/* Header */}
               <div className="profile-content">
-                <div className="flex items-center gap-3 mb-4">
-                  <div className="h-px w-8 bg-yellow-500/40" />
-                  <span className="font-rock-salt text-yellow-500 transform -rotate-2 text-lg">
-                    Artist Profile
-                  </span>
-                </div>
-                <h1 className="font-heading font-bold text-6xl md:text-8xl text-white uppercase leading-[0.85] tracking-tighter">
+                <p className="text-accent-gold text-xs uppercase tracking-[.2em] mb-5">Il team · Black Bulls Lab</p>
+                <h1 className="font-serif text-4xl md:text-6xl lg:text-7xl leading-[.95] text-white">
                   {member.name}
                 </h1>
-                <p className="font-heading text-xl md:text-2xl text-yellow-500 uppercase tracking-[0.2em] font-medium mt-4">
+                <p className="font-syne text-sm md:text-base font-bold text-accent-gold uppercase tracking-[.12em] mt-5">
                   {member.role}
                 </p>
               </div>
@@ -97,7 +90,7 @@ export function TeamMemberClient({ member }: TeamMemberClientProps) {
               {/* Bio Section */}
               <div className="profile-content space-y-6">
                 <div className="flex items-center gap-2 text-white/40 uppercase tracking-widest text-xs font-bold">
-                  <BookOpen size={14} className="text-yellow-500" />
+                  <BookOpen size={14} className="text-accent-gold" />
                   <span>Biografia</span>
                 </div>
                 <div className="font-sans text-lg md:text-xl text-zinc-300 space-y-6 leading-relaxed font-light max-w-2xl">
@@ -116,15 +109,15 @@ export function TeamMemberClient({ member }: TeamMemberClientProps) {
                 <div className="profile-content grid grid-cols-1 md:grid-cols-2 gap-6 pt-4">
                   {/* Qualifiche */}
                   {member.qualifiche && member.qualifiche.length > 0 && (
-                    <div className="bg-white/5 border border-white/10 rounded-2xl p-6 md:p-8 hover:border-yellow-500/20 transition duration-500">
-                      <div className="flex items-center gap-2 text-yellow-500 uppercase tracking-widest text-xs font-bold mb-6">
+                    <div className="border border-white/15 p-6 md:p-8">
+                      <div className="flex items-center gap-2 text-accent-gold uppercase tracking-widest text-xs font-bold mb-6">
                         <Award size={16} />
                         <span>Skill & Qualifiche</span>
                       </div>
                       <ul className="space-y-4">
                         {member.qualifiche.map((q, i) => (
                           <li key={i} className="flex items-center gap-3">
-                            <div className="w-1.5 h-1.5 rounded-full bg-yellow-500 shadow-[0_0_8px_rgba(234,179,8,0.6)] shrink-0" />
+                            <div className="w-1.5 h-1.5 rounded-full bg-accent-gold shadow-[0_0_8px_rgba(200,169,107,0.6)] shrink-0" />
                             <span className="font-sans text-zinc-300 text-sm tracking-wide uppercase">{q}</span>
                           </li>
                         ))}
@@ -134,15 +127,15 @@ export function TeamMemberClient({ member }: TeamMemberClientProps) {
 
                   {/* Formazione */}
                   {member.formazione && member.formazione.length > 0 && (
-                    <div className="bg-white/5 border border-white/10 rounded-2xl p-6 md:p-8 hover:border-yellow-500/20 transition duration-500">
-                      <div className="flex items-center gap-2 text-yellow-500 uppercase tracking-widest text-xs font-bold mb-6">
+                    <div className="border border-white/15 p-6 md:p-8">
+                      <div className="flex items-center gap-2 text-accent-gold uppercase tracking-widest text-xs font-bold mb-6">
                         <Star size={16} />
                         <span>Formazione</span>
                       </div>
                       <ul className="space-y-3">
                         {member.formazione.map((f, i) => (
                           <li key={i} className="flex items-start gap-3">
-                            <div className="w-1.5 h-1.5 rounded-full bg-yellow-500/40 mt-1.5 shrink-0" />
+                            <div className="w-1.5 h-1.5 rounded-full bg-accent-gold/40 mt-1.5 shrink-0" />
                             <span className="font-sans text-zinc-400 text-sm leading-relaxed">{f}</span>
                           </li>
                         ))}
@@ -153,24 +146,31 @@ export function TeamMemberClient({ member }: TeamMemberClientProps) {
               )}
 
               {/* Actions */}
-              <div className="profile-content pt-10 flex flex-wrap gap-6">
-                <PrimaryButton href={whatsappUrl} size="lg">
-                    PRENOTA PER IL TUO EVENTO
-                </PrimaryButton>
-                
+              <div className="profile-content pt-10 flex flex-col sm:flex-row gap-3">
+                <a
+                  href={whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-12 items-center justify-center gap-3 bg-accent-gold text-black-pure px-7 py-4 font-syne text-xs font-bold uppercase tracking-[.12em] hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+                >
+                  Prenota per il tuo evento <ArrowRight size={16} aria-hidden="true" />
+                </a>
+
                 {member.socialUrl && (
-                  <SecondaryButton href={member.socialUrl} size="lg">
-                    <Instagram size={18} className="mr-2" />
-                    <span>Segui su Instagram</span>
-                  </SecondaryButton>
+                  <a
+                    href={member.socialUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-12 items-center justify-center gap-3 border border-white/40 text-white px-7 py-4 font-syne text-xs font-bold uppercase tracking-[.12em] hover:border-accent-gold hover:text-accent-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold"
+                  >
+                    <Instagram size={16} aria-hidden="true" /> Segui su Instagram
+                  </a>
                 )}
               </div>
             </div>
           </div>
         </div>
       </div>
-      {/* Background Decorative Element */}
-      <div className="absolute top-0 right-0 -translate-y-1/2 translate-x-1/4 w-150 h-150 bg-yellow-500/5 rounded-full blur-[120px] pointer-events-none -z-10" />
     </div>
   );
 }
