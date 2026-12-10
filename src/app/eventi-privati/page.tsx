@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     title: "Feste private a Torino | Black Bulls Lab",
     description: "Format ed esperienze dal vivo per compleanni, lauree e feste private a Torino.",
     url: `${SITE_URL}/eventi-privati`,
-    images: [{ url: `${SITE_URL}/images/brand/bg-hero-wide.webp`, width: 1200, height: 630, alt: "Feste private a Torino — Black Bulls Lab" }],
+    images: [{ url: `${SITE_URL}/images/og/serata-envy.webp`, width: 1200, height: 630, alt: "Feste private a Torino — Black Bulls Lab" }],
   },
 };
 

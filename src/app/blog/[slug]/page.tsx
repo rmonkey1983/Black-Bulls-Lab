@@ -11,6 +11,7 @@ import { PreFooterCTA } from "@/components/layout/PreFooterCTA";
 import { SITE_URL } from "@/lib/constants";
 import { MDXComponentsProps } from "@/types/mdx";
 import { buildArticleSchema } from "@/lib/schemas";
+import { toOgImage } from "@/lib/metadata";
 
 interface BlogPostPageProps {
   params: Promise<{ slug: string }>;
@@ -31,15 +32,22 @@ export async function generateMetadata({
 
   if (!post) return {};
 
+  const metaTitle = post.seoTitle ?? post.title;
+  const url = `${SITE_URL}/blog/${slug}`;
+
   return {
-    title: post.title,
-    alternates: { canonical: `${SITE_URL}/blog/${slug}` },
+    title: metaTitle,
+    alternates: { canonical: url },
     description: post.description,
     openGraph: {
-      title: `${post.title} | Black Bulls Lab`,
+      type: "article",
+      title: `${metaTitle} | Black Bulls Lab`,
       description: post.description,
-      url: `https://blackbullslab.it/blog/${slug}`,
-      images: [{ url: post.coverImage }],
+      url,
+      publishedTime: post.date,
+      ...(post.dateModified ? { modifiedTime: post.dateModified } : {}),
+      authors: [post.author],
+      images: [{ ...toOgImage(post.coverImage), alt: post.title }],
     },
   };
 }
@@ -47,13 +55,13 @@ export async function generateMetadata({
 const components = {
   h2: (props: MDXComponentsProps['heading']) => (
     <h2
-      className="font-heading break-words text-3xl md:text-4xl font-bold uppercase text-white mt-16 mb-8 border-b border-white/5 pb-4"
+      className="font-serif break-words text-3xl md:text-4xl leading-[1.05] text-white max-w-[680px] mx-auto mt-16 mb-8 border-b border-white/10 pb-4"
       {...props}
     />
   ),
   h3: (props: MDXComponentsProps['heading']) => (
     <h3
-      className="font-heading text-xl md:text-2xl font-bold uppercase text-rama-accent mt-12 mb-6"
+      className="font-serif text-2xl md:text-3xl leading-tight text-accent-gold max-w-[680px] mx-auto mt-12 mb-6"
       {...props}
     />
   ),
@@ -65,13 +73,13 @@ const components = {
   ),
   a: (props: MDXComponentsProps['anchor']) => (
     <a
-      className="text-rama-accent hover:text-white underline underline-offset-4 transition-colors font-medium"
+      className="text-accent-gold hover:text-white underline underline-offset-4 transition-colors font-medium"
       {...props}
     />
   ),
   blockquote: (props: MDXComponentsProps['blockquote']) => (
     <blockquote
-      className="max-w-[680px] mx-auto border-l-4 border-rama-accent bg-zinc-900/50 p-8 my-12 italic text-xl text-zinc-200 font-serif"
+      className="max-w-[680px] mx-auto border-l-4 border-accent-gold bg-zinc-900/50 p-8 my-12 italic text-xl text-zinc-200 font-serif"
       {...props}
     />
   ),
@@ -110,7 +118,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     .slice(0, 2);
 
   const categoryStyles = {
-    seo: "bg-rama-accent/10 text-rama-accent border-rama-accent/20",
+    seo: "bg-accent-gold/10 text-accent-gold border-accent-gold/20",
     eventi: "bg-zinc-800/10 text-zinc-400 border-zinc-800/20",
     team: "bg-white/5 text-white/70 border-white/10",
   };
@@ -130,21 +138,29 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
   };
 
   return (
-    <article className="min-h-screen bg-zinc-950 pt-32 pb-20">
+    <article className="min-h-screen bg-black-pure pt-32 pb-20">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: buildArticleSchema(post.title, post.author, post.date, post.content),
+          __html: buildArticleSchema({
+            title: post.title,
+            description: post.description,
+            author: post.author,
+            publishDate: post.date,
+            modifiedDate: post.dateModified,
+            image: post.coverImage,
+            url: `${SITE_URL}/blog/${post.slug}`,
+          }),
         }}
       />
       <div className="max-w-7xl mx-auto px-6">
         {/* Breadcrumb */}
         <nav className="flex items-center gap-2 text-[10px] text-zinc-500 uppercase tracking-widest font-bold mb-12">
-          <Link href="/" className="hover:text-rama-accent transition-colors">
+          <Link href="/" className="hover:text-accent-gold transition-colors">
             Home
           </Link>
           <span>/</span>
-          <Link href="/blog" className="hover:text-rama-accent transition-colors">
+          <Link href="/blog" className="hover:text-accent-gold transition-colors">
             Blog
           </Link>
           <span>/</span>
@@ -157,7 +173,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         <header className="max-w-4xl mx-auto text-center space-y-8 mb-16">
           <div
             className={cn(
-              "inline-block px-4 py-1 rounded-full border text-[10px] uppercase font-bold tracking-[0.2em]",
+              "inline-block px-4 py-1 border text-[10px] uppercase font-bold tracking-[0.2em]",
               categoryStyles[post.category as keyof typeof categoryStyles] ||
                 categoryStyles.seo
             )}
@@ -166,21 +182,21 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               post.category}
           </div>
 
-          <h1 className="font-heading break-words text-4xl md:text-6xl lg:text-7xl font-bold uppercase text-white leading-tight tracking-tighter">
+          <h1 className="font-serif break-words text-4xl md:text-6xl lg:text-7xl leading-[.95] text-white">
             {post.title}
           </h1>
 
           <div className="flex flex-wrap items-center justify-center gap-6 text-[11px] text-zinc-400 uppercase tracking-widest font-bold">
             <div className="flex items-center gap-2">
-              <User size={14} className="text-rama-accent/50" />
+              <User size={14} className="text-accent-gold/50" />
               <span>{post.author}</span>
             </div>
             <div className="flex items-center gap-2">
-              <Calendar size={14} className="text-rama-accent/50" />
+              <Calendar size={14} className="text-accent-gold/50" />
               <span>{formatDate(post.date)}</span>
             </div>
             <div className="flex items-center gap-2">
-              <Clock size={14} className="text-rama-accent/50" />
+              <Clock size={14} className="text-accent-gold/50" />
               <span>{post.readingTime}</span>
             </div>
           </div>
@@ -188,9 +204,9 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
         {/* Author Byline Section */}
         {post.author.toLowerCase() === "julian halili" && (
-          <div className="max-w-2xl mx-auto mb-16 p-6 border border-white/5 bg-[#0A0A0A] rounded-xl flex flex-col sm:flex-row items-center gap-6 text-left">
+          <div className="max-w-2xl mx-auto mb-16 p-6 border border-white/15 bg-black-elevated/25 flex flex-col sm:flex-row items-center gap-6 text-left">
             <div className="w-16 h-16 rounded-full border border-accent-gold/20 flex items-center justify-center bg-accent-gold/5 shrink-0">
-              <span className="font-heading text-lg font-bold text-accent-gold">JH</span>
+              <span className="font-serif text-lg text-accent-gold">JH</span>
             </div>
             <div className="space-y-2">
               <div className="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-2">
@@ -198,7 +214,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                 <span className="text-[9px] text-accent-gold uppercase font-bold tracking-widest bg-accent-gold/5 px-2 py-0.5 border border-accent-gold/20 self-start sm:self-auto">Founder, BBL</span>
               </div>
               <p className="font-inter text-xs text-zinc-400 leading-relaxed">
-                Julian Halili è il fondatore di Black Bulls Lab. Con la passione per l&apos;innovazione digitale e l&apos;intrattenimento interattivo, progetta dinner show e format immersivi unici a Torino, unendo tecnologia e game design per ridefinire lo spettacolo dal vivo.
+                Julian Halili è il fondatore di Black Bulls Lab: progetta i format dal vivo del laboratorio e ne segue l&apos;organizzazione a Torino.
               </p>
               <a 
                 href="https://instagram.com/blackbullslab" 
@@ -208,6 +224,9 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               >
                 Segui su Instagram →
               </a>
+              <Link href="/team/julian" className="ml-4 inline-block font-syne text-[10px] text-accent-gold uppercase tracking-widest hover:text-white transition-colors mt-1">
+                Profilo →
+              </Link>
             </div>
           </div>
         )}
@@ -239,12 +258,12 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         {relatedPosts.length > 0 && (
           <section className="space-y-12">
             <div className="flex items-center justify-between">
-              <h2 className="font-heading text-3xl font-bold uppercase text-white tracking-widest">
+              <h2 className="font-serif text-3xl md:text-5xl leading-[1.05] text-white">
                 Articoli Correlati
               </h2>
               <Link
                 href="/blog"
-                className="group flex items-center gap-2 text-xs text-zinc-400 uppercase tracking-widest font-bold hover:text-rama-accent transition-colors"
+                className="group flex items-center gap-2 text-xs text-zinc-400 uppercase tracking-widest font-bold hover:text-accent-gold transition-colors"
               >
                 Vedi tutti <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
               </Link>
@@ -257,7 +276,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                   href={`/blog/${rp.slug}`}
                   className="group block space-y-6"
                 >
-                  <div className="relative aspect-video overflow-hidden rounded-xl border border-white/5 transition duration-500 group-hover:border-rama-accent/30">
+                  <div className="relative aspect-video overflow-hidden border border-white/15 transition duration-500 group-hover:border-accent-gold/30">
                     <Image
                       src={rp.coverImage}
                       alt={rp.title}
@@ -266,7 +285,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                     />
                   </div>
                   <div className="space-y-2">
-                    <h3 className="font-heading text-xl font-bold uppercase text-white group-hover:text-rama-accent transition-colors">
+                    <h3 className="font-serif text-2xl leading-tight text-white group-hover:text-accent-gold transition-colors">
                       {rp.title}
                     </h3>
                     <p className="font-sans text-sm text-zinc-400 line-clamp-2">

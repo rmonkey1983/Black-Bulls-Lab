@@ -10,13 +10,13 @@ export const metadata: Metadata = {
         title: "Format ed esperienze dal vivo a Torino | Black Bulls Lab",
         description: "Format ed esperienze dal vivo per pubblico, aziende, feste private e location a Torino e in Piemonte.",
         url: `${SITE_URL}/format`,
-        images: [{ url: "/images/brand/bg-hero-wide.webp", width: 1200, height: 630, alt: "Format | Black Bulls Lab" }],
+        images: [{ url: "/images/og/serata-envy.webp", width: 1200, height: 630, alt: "Format | Black Bulls Lab" }],
     },
     twitter: {
         card: "summary_large_image",
         title: "Format ed esperienze dal vivo a Torino | Black Bulls Lab",
         description: "Format ed esperienze dal vivo per pubblico, aziende, feste private e location a Torino e in Piemonte.",
-        images: ["/images/brand/bg-hero-wide.webp"],
+        images: ["/images/og/serata-envy.webp"],
     },
 };
 

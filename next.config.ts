@@ -19,6 +19,14 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Dominio canonico: blackbullslab.it. Le pagine su .com (e www) vanno al .it con lo stesso path.
+      // /api/* è escluso: webhook (es. Stripe) e client configurati sul .com non seguono i redirect.
+      {
+        source: '/:path((?!api/).*)',
+        has: [{ type: 'host', value: '(?:www\\.)?blackbullslab\\.com' }],
+        destination: 'https://blackbullslab.it/:path',
+        permanent: true,
+      },
       { source: '/esperimenti', destination: '/format', permanent: true },
       { source: '/esperimenti/:path*', destination: '/format/:path*', permanent: true },
       { source: '/events', destination: '/calendario', permanent: true },

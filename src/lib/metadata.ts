@@ -7,7 +7,7 @@
 import type { Metadata } from "next";
 import { SITE_NAME, SITE_URL as BASE_URL } from "./constants";
 
-const OG_IMAGE  = `${BASE_URL}/images/brand/bg-hero-wide.webp`; // unico file per OG + Twitter
+const OG_IMAGE  = `${BASE_URL}/images/og/serata-envy.webp`; // unico file per OG + Twitter
 
 // ─── Metadata base (ereditato da tutte le pagine) ────────────────────────────
 
@@ -29,7 +29,7 @@ export const baseMetadata: Metadata = {
   },
   icons: {
     icon: "/favicon.ico",
-    apple: "/brand/bbl-monogram.webp",
+    apple: "/brand/bbl-icon-192.png",
   },
   openGraph: {
     siteName: SITE_NAME,
@@ -72,16 +72,16 @@ export const homepageMetadata: Metadata = {
         url: OG_IMAGE,
         width: 1200,
         height: 630,
-        alt: "Black Bulls Lab — Dinner Show Torino",
+        alt: "Black Bulls Lab, esperienze dal vivo a Torino",
       },
     ],
   },
   twitter: {
     ...baseMetadata.twitter,
-    title: "Dinner Show Torino e Eventi Immersivi | Black Bulls Lab",
+    title: "Esperienze dal vivo a Torino | Black Bulls Lab",
     description:
-      "Esperienze interattive uniche a Torino. Dinner show immersivi e serate indimenticabili.",
-    images: [OG_IMAGE], // ← era /images/brand/bg-hero-wide.webp, ora allineato all'OG
+      "Format ed esperienze dal vivo a Torino in cui il pubblico è parte attiva: eventi aziendali, feste private, locali e serate pubbliche.",
+    images: [OG_IMAGE],
   },
   alternates: {
     canonical: BASE_URL,
@@ -115,17 +115,17 @@ export const corporateMetadata: Metadata = {
     url: `${BASE_URL}/eventi-aziendali`,
     images: [
       {
-        url: `${BASE_URL}/images/brand/bg-stage-lights.webp`,
+        url: `${BASE_URL}/images/og/bg-stage-lights.webp`,
         width: 1200,
         height: 630,
-        alt: "Black Bulls Lab — Team Building Immersivo e Eventi Aziendali",
+        alt: "Black Bulls Lab, team building ed eventi aziendali a Torino",
       },
     ],
   },
   twitter: {
     ...baseMetadata.twitter,
     title: "Team building ed eventi aziendali a Torino | Black Bulls Lab",
-    images: [`${BASE_URL}/images/brand/bg-stage-lights.webp`],
+    images: [`${BASE_URL}/images/og/bg-stage-lights.webp`],
   },
   alternates: {
     canonical: `${BASE_URL}/eventi-aziendali`,
@@ -204,3 +204,21 @@ export function buildFormatMetadata({
     keywords: ["a cena con il bugiardo", "social deception dinner show"],
   });
 */
+
+// ─── Anteprime social 1200×630 ───────────────────────────────────────────────
+
+/** Immagini di copertina che hanno una versione 1200×630 in /images/og. */
+const OG_CARDS: Record<string, string> = {
+  "/images/brand/bg-stage-lights.webp": "/images/og/bg-stage-lights.webp",
+  "/images/format/il-palqo/serata-envy-torino.webp": "/images/og/serata-envy.webp",
+};
+
+/**
+ * Per Open Graph usa la versione 1200×630 della copertina quando esiste,
+ * altrimenti il percorso originale.
+ */
+export function toOgImage(src: string): { url: string; width?: number; height?: number } {
+  const og = OG_CARDS[src];
+  if (og) return { url: og, width: 1200, height: 630 };
+  return { url: src };
+}

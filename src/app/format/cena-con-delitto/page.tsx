@@ -17,7 +17,7 @@ export const metadata = buildFormatMetadata({
     title: "Cena con Delitto a Torino",
     description: "Cena con Delitto a Torino con Black Bulls Lab: segui il caso, raccogli gli indizi e ricostruisci l’accaduto durante la cena. Date pubbliche e preventivi.",
     slug: "cena-con-delitto",
-    image: "https://blackbullslab.it/images/brand/bg-stage-lights.webp",
+    image: "https://blackbullslab.it/images/og/bg-stage-lights.webp",
     keywords: ["cena con delitto Torino"],
 });
 
@@ -25,7 +25,7 @@ export default function CenaConDelittoPage() {
     const serviceLd = getFormatServiceJsonLd({
         name: "Cena con Delitto",
         description: "Una cena con un’indagine in cui i partecipanti seguono il caso e provano a ricostruire ciò che è accaduto.",
-        image: `${SITE_URL}/images/brand/bg-venue-crowd.webp`,
+        image: `${SITE_URL}/images/og/bg-stage-lights.webp`,
         url: `${SITE_URL}/format/cena-con-delitto`,
         serviceType: "Cena con delitto",
     });

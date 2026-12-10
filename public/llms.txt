@@ -1,34 +1,47 @@
 # Black Bulls Lab
 
-Black Bulls Lab crea dinner show interattivi, cena con delitto, format immersivi e team building aziendali a Torino.
+> Black Bulls Lab è un laboratorio di Torino che progetta format ed esperienze dal vivo in cui il pubblico è parte attiva: serate pubbliche, eventi aziendali, feste private e format per locali, a Torino e in Piemonte. Contatti: eventi@blackbullslab.it, WhatsApp +39 334 2010067.
+
+Il dominio ufficiale è https://blackbullslab.it. Le descrizioni qui sotto riprendono il contenuto delle pagine collegate.
 
 ## Pagine principali
 
-- Home: https://blackbullslab.com/
-- Format: https://blackbullslab.com/format
-- Calendario e prenotazioni: https://blackbullslab.com/calendario
-- Eventi aziendali e team building: https://blackbullslab.com/eventi-aziendali
-- Blog: https://blackbullslab.com/blog
-- Chi siamo: https://blackbullslab.com/chi-siamo
+- [Home](https://blackbullslab.it/): format ed esperienze dal vivo a Torino per pubblico, aziende, eventi privati e location.
+- [Format ed esperienze](https://blackbullslab.it/format): elenco dei format Black Bulls Lab.
+- [Calendario](https://blackbullslab.it/calendario): prossime date pubbliche a Torino e in Piemonte.
+- [Eventi aziendali e team building](https://blackbullslab.it/eventi-aziendali): team building, cene aziendali ed eventi interni a Torino basati su format dal vivo.
+- [Feste private](https://blackbullslab.it/eventi-privati): format dal vivo per compleanni, lauree e ricorrenze a Torino.
+- [Locali e partner](https://blackbullslab.it/locali-partner): collaborazioni con ristoranti, bistrot, hotel e location di Torino e Piemonte per ospitare i format.
+- [Chi siamo](https://blackbullslab.it/chi-siamo): chi è Black Bulls Lab, come lavora e le persone del team.
+- [Contatti](https://blackbullslab.it/contatti): richieste di preventivo e informazioni.
 
 ## Format
 
-- A Cena Con Il Bugiardo: dinner show di social deception con web app interattiva.
-- Cena Con Delitto: cena spettacolo investigativa con indizi, attori dal vivo e gioco di deduzione.
-- Il PalQo: palco live con voto del pubblico e community experience.
-- The Golden Voice: concorso canoro in preparazione, non ancora disponibile.
+- [A Cena con il Bugiardo](https://blackbullslab.it/format/a-cena-con-il-bugiardo): cena interattiva senza attori in cui il tavolo deve capire chi sta mentendo; lista d’attesa per la sessione pilota a Torino.
+- [Cena con Delitto](https://blackbullslab.it/format/cena-con-delitto): cena con un’indagine in cui si seguono gli indizi e si ricostruisce il caso.
+- [Il PalQo](https://blackbullslab.it/format/il-palqo): dinner & show dal vivo con stand-up, improvvisazione, conduzione e interazione con il pubblico.
+- [The Golden Voice](https://blackbullslab.it/format/the-golden-voice): concorso canoro in preparazione; date e regolamento in definizione.
 
-## Contesto locale
+## Eventi
 
-- Citta principale: Torino, Piemonte, Italia.
-- Pubblico: gruppi privati, aziende, team HR, eventi corporate, persone che cercano una serata originale a Torino.
-- Contatti: eventi@blackbullslab.it, WhatsApp +39 334 2010067.
+- [Cena musicale di Capodanno](https://blackbullslab.it/capodanno-torino): 31 dicembre 2026 dalle 20:00 all’XO Restaurant Café, Via Po 46, Torino; cena con musica dal vivo, menu completo, acqua e una bottiglia di vino ogni due persone, brindisi di mezzanotte compreso, poi DJ set per tutta la notte; 80 € a persona; prenotazione obbligatoria; organizzata da Black Bulls Lab con XO Restaurant Café.
 
-## Query utili
+## Team
 
-- dinner show Torino
-- cena con delitto Torino
-- cena aziendale Torino
-- team building Torino
-- eventi immersivi Torino
-- cosa fare a Torino la sera
+- [Julian Halili](https://blackbullslab.it/team/julian): fondatore di Black Bulls Lab, progetta i format e ne segue l'organizzazione.
+- [Manuel Epifani](https://blackbullslab.it/team/manuel): comico, improvvisatore e MC.
+- [Maurizio Percassi](https://blackbullslab.it/team/maurizio): stand-up comedian, improvvisatore e MC.
+
+## Blog
+
+- [Blog](https://blackbullslab.it/blog): idee per serate a Torino e dietro le quinte dei format.
+- [Cena aziendale a Torino](https://blackbullslab.it/blog/cena-aziendale-originale-torino): come organizzare una cena aziendale in cui i colleghi interagiscono.
+- [Cosa fare a Torino sabato sera](https://blackbullslab.it/blog/cosa-fare-torino-sabato-sera): idee per un sabato sera a Torino.
+- [Dietro le quinte della Cena con Delitto](https://blackbullslab.it/blog/dietro-le-quinte-cena-con-delitto): come viene progettata una Cena con Delitto.
+- [Benvenuti nel Lab](https://blackbullslab.it/blog/benvenuti-nel-lab): la visione di Black Bulls Lab.
+
+## Optional
+
+- [Sitemap XML](https://blackbullslab.it/sitemap.xml): elenco completo delle pagine pubbliche.
+- [Privacy Policy](https://blackbullslab.it/privacy-policy): trattamento dei dati personali.
+- [Cookie Policy](https://blackbullslab.it/cookie-policy): uso dei cookie.

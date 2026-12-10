@@ -4,12 +4,13 @@ import { SITE_URL } from "@/lib/constants";
 export const metadata: Metadata = {
     title: "Gallery",
     description:
-        "Esplora la galleria fotografica di Black Bulls Lab. Guarda i momenti più iconici dei nostri dinner show, performance e serate esclusive a Torino.",
+        "Foto delle serate Black Bulls Lab a Torino. L'archivio è in preparazione.",
     alternates: { canonical: `${SITE_URL}/gallery` },
     robots: { index: false, follow: true },
     openGraph: {
-        title: "Galleria Foto | Black Bulls Lab — Momenti d'Atmosfera",
-        description: "Rivivi le emozioni delle serate Black Bulls Lab attraverso i nostri scatti più belli.",
+        title: "Gallery | Black Bulls Lab",
+        description: "Foto delle serate Black Bulls Lab a Torino.",
+        images: [{ url: "/images/og/serata-envy.webp", width: 1200, height: 630, alt: "Black Bulls Lab" }],
         url: `${SITE_URL}/gallery`,
     },
 };

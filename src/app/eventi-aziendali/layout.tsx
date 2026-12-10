@@ -11,14 +11,14 @@ export const metadata: Metadata = {
         description:
             "Format dal vivo per team building, cene aziendali ed eventi interni a Torino.",
         url: "https://blackbullslab.it/eventi-aziendali",
-        images: [{ url: "/images/brand/bg-hero-wide.webp", width: 1200, height: 630, alt: "Team Building e Cene Aziendali — Black Bulls Lab" }],
+        images: [{ url: "/images/og/serata-envy.webp", width: 1200, height: 630, alt: "Team Building e Cene Aziendali — Black Bulls Lab" }],
     },
     twitter: {
         card: "summary_large_image",
         title: "Eventi Aziendali e Team Building a Torino | Black Bulls Lab",
         description:
             "Format live per cene aziendali, team building e eventi corporate a Torino.",
-        images: ["/images/brand/bg-hero-wide.webp"],
+        images: ["/images/og/serata-envy.webp"],
     },
 };
 

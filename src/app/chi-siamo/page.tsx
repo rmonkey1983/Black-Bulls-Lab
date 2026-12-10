@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     title: "Chi siamo | Black Bulls Lab, format ed esperienze dal vivo a Torino",
     description: "Scopri Black Bulls Lab: format, partecipazione e regia per esperienze dal vivo a Torino e in Piemonte.",
     url: `${SITE_URL}/chi-siamo`,
-    images: [{ url: "/images/brand/bg-stage-lights.webp", width: 1200, height: 630, alt: "Black Bulls Lab" }],
+    images: [{ url: "/images/og/bg-stage-lights.webp", width: 1200, height: 630, alt: "Black Bulls Lab" }],
   },
 };
 

@@ -8,8 +8,12 @@ const BLOG_DIR = path.join(process.cwd(), 'content/blog')
 export type BlogPost = {
   slug: string
   title: string
+  /** Title per la SERP quando quello editoriale supera ~60 caratteri. */
+  seoTitle?: string
   description: string
   date: string
+  /** Data dell'ultima revisione sostanziale, se diversa dalla pubblicazione. */
+  dateModified?: string
   category: 'seo' | 'eventi' | 'team'
   author: string
   coverImage: string
@@ -31,11 +35,13 @@ export function getAllPosts(): BlogPost[] {
       return {
         slug,
         title: data.title ?? 'Senza Titolo',
+        seoTitle: data.seoTitle,
         description: data.description ?? '',
         date: data.date ?? new Date().toISOString(),
+        dateModified: data.dateModified,
         category: data.category ?? 'seo',
         author: data.author ?? 'Black Bulls Lab',
-        coverImage: data.coverImage ?? '/images/brand/bg-hero-wide.webp',
+        coverImage: data.coverImage ?? '/images/brand/bg-stage-lights.webp',
         readingTime: readingTime(content).text,
         content,
       } as BlogPost
@@ -53,11 +59,13 @@ export function getPostBySlug(slug: string): BlogPost | null {
   return {
     slug,
     title: data.title ?? 'Senza Titolo',
+    seoTitle: data.seoTitle,
     description: data.description ?? '',
     date: data.date ?? new Date().toISOString(),
+    dateModified: data.dateModified,
     category: data.category ?? 'seo',
     author: data.author ?? 'Black Bulls Lab',
-    coverImage: data.coverImage ?? '/images/brand/bg-hero-wide.webp',
+    coverImage: data.coverImage ?? '/images/brand/bg-stage-lights.webp',
     readingTime: readingTime(content).text,
     content,
   } as BlogPost

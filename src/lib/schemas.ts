@@ -27,6 +27,17 @@ export function buildOrganizationSchema(): string {
         "url": SITE_URL,
         "logo": `${SITE_URL}/brand/bbl-logo-horizontal.webp`,
         "description": "Black Bulls Lab è un laboratorio di Torino che progetta format ed esperienze dal vivo per pubblico, aziende, privati e location.",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Torino",
+            "addressRegion": "Piemonte",
+            "addressCountry": "IT"
+        },
+        "areaServed": [
+            { "@type": "City", "name": "Torino" },
+            { "@type": "AdministrativeArea", "name": "Piemonte" }
+        ],
+        "knowsAbout": ["format dal vivo", "eventi aziendali", "team building", "feste private", "cena con delitto", "dinner show"],
         "contactPoint": {
             "@type": "ContactPoint",
             "telephone": CONTACT_PHONE,
@@ -39,63 +50,6 @@ export function buildOrganizationSchema(): string {
             SOCIAL_LINKS.facebook,
             SOCIAL_LINKS.tiktok
         ]
-    };
-    return JSON.stringify(schema, null, 2);
-}
-
-/**
- * 3. buildEventSchema
- * Creates an Event schema.
- * Impact: Event details show up in Google search carousel.
- * 
- * @param date - Start date/time ISO string (e.g. 2026-06-20T19:30:00+02:00)
- * @param title - Name of the event format
- * @param price - Ticket price in Euros
- * @param slots - Max capacity (optional)
- * @returns Valid JSON-LD string
- */
-export function buildEventSchema(
-    date: string,
-    title: string,
-    price: number,
-    slots?: number
-): string {
-    // Validation constraint: Google requires event attendance mode, status, and offers for tickets.
-    const schema = {
-        "@context": "https://schema.org",
-        "@type": "Event",
-        "name": title,
-        "description": `${title} — Un'esperienza immersiva di Black Bulls Lab a Torino.`,
-        "startDate": date,
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "eventStatus": "https://schema.org/EventScheduled",
-        "typicalAgeRange": "18+",
-        "location": {
-            "@type": "Place",
-            "name": "Black Bulls Lab - Torino",
-            "address": {
-                "@type": "PostalAddress",
-                "addressLocality": "Torino",
-                "addressRegion": "TO",
-                "postalCode": "10100",
-                "addressCountry": "IT"
-            }
-        },
-        "image": `${SITE_URL}/images/brand/bg-hero-wide.webp`,
-        "url": `${SITE_URL}/format/${title.toLowerCase().replace(/\s+/g, "-")}`,
-        "organizer": {
-            "@type": "Organization",
-            "name": SITE_NAME,
-            "url": SITE_URL
-        },
-        "offers": {
-            "@type": "Offer",
-            "price": price > 0 ? price.toString() : "50.00",
-            "priceCurrency": "EUR",
-            "availability": "https://schema.org/InStock",
-            "url": `${SITE_URL}/calendario`
-        },
-        ...(slots ? { "maximumAttendeeCapacity": slots } : {})
     };
     return JSON.stringify(schema, null, 2);
 }
@@ -127,43 +81,46 @@ export function buildFAQSchema(
     return JSON.stringify(schema, null, 2);
 }
 
+interface ArticleSchemaInput {
+    title: string;
+    description: string;
+    author: string;
+    /** Data di pubblicazione (YYYY-MM-DD). */
+    publishDate: string;
+    /** Ultima revisione sostanziale (YYYY-MM-DD); se assente coincide con publishDate. */
+    modifiedDate?: string;
+    /** Percorso o URL dell'immagine di copertina. */
+    image: string;
+    /** URL canonico dell'articolo. */
+    url: string;
+}
+
+/** Pagine autore interne: il link punta al profilo sul sito, non ai social. */
+const AUTHOR_PAGES: Record<string, string> = {
+    "julian halili": `${SITE_URL}/team/julian`,
+};
+
 /**
  * 5. buildArticleSchema
- * Creates an Article schema (BlogPosting).
- * Impact: News, blogs, and articles carousel formatting.
- * 
- * @param title - Article headline
- * @param author - Author name
- * @param publishDate - Published date (YYYY-MM-DD)
- * @param content - Full text of the article
- * @returns Valid JSON-LD string
+ * Creates an Article schema for blog posts.
  */
-export function buildArticleSchema(
-    title: string,
-    author: string,
-    publishDate: string,
-    content: string
-): string {
-    // Validation constraint: Must contain author (Person/Org) and publisher info.
-    const plainTextBody = content
-        .replace(/<[^>]*>/g, "") // remove simple HTML
-        .replace(/[#*`[\]()]/g, "") // remove Markdown symbols
-        .trim();
-
+export function buildArticleSchema({ title, description, author, publishDate, modifiedDate, image, url }: ArticleSchemaInput): string {
+    const authorUrl = AUTHOR_PAGES[author.toLowerCase()];
     const schema = {
         "@context": "https://schema.org",
         "@type": "Article",
         "headline": title,
-        "description": title,
+        "description": description,
         "datePublished": publishDate,
-        "dateModified": publishDate,
-        "author": {
-            "@type": "Person",
-            "name": author,
-            "url": author === "Julian Halili" ? "https://instagram.com/blackbullslab" : SITE_URL
-        },
+        "dateModified": modifiedDate ?? publishDate,
+        "mainEntityOfPage": { "@type": "WebPage", "@id": url },
+        "url": url,
+        "author": authorUrl
+            ? { "@type": "Person", "name": author, "url": authorUrl }
+            : { "@type": "Organization", "name": SITE_NAME, "url": SITE_URL },
         "publisher": {
             "@type": "Organization",
+            "@id": `${SITE_URL}/#organization`,
             "name": SITE_NAME,
             "url": SITE_URL,
             "logo": {
@@ -171,54 +128,8 @@ export function buildArticleSchema(
                 "url": `${SITE_URL}/brand/bbl-logo-horizontal.webp`
             }
         },
-        "image": `${SITE_URL}/images/brand/bg-hero-wide.webp`,
-        "articleBody": plainTextBody,
-        "keywords": "Dinner Show, Eventi Immersivi, Torino, Intrattenimento"
-    };
-    return JSON.stringify(schema, null, 2);
-}
-
-/**
- * 6. buildReviewSchema
- * Creates a Review schema.
- * Impact: Star rating stars displayed in search snippets.
- * 
- * @param author - Reviewer's name
- * @param rating - Numeric rating (1-5)
- * @param text - Review description text
- * @returns Valid JSON-LD string
- */
-export function buildReviewSchema(
-    author: string,
-    rating: number,
-    text: string
-): string {
-    // Validation constraint: Must contain itemReviewed and rating bounds.
-    const schema = {
-        "@context": "https://schema.org",
-        "@type": "Review",
-        "author": {
-            "@type": "Person",
-            "name": author
-        },
-        "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": rating.toString(),
-            "bestRating": "5",
-            "worstRating": "1"
-        },
-        "reviewBody": text,
-        "itemReviewed": {
-            "@type": "EntertainmentBusiness",
-            "name": SITE_NAME,
-            "image": `${SITE_URL}/images/brand/bg-hero-wide.webp`,
-            "telephone": CONTACT_PHONE,
-            "address": {
-                "@type": "PostalAddress",
-                "addressLocality": "Torino",
-                "addressCountry": "IT"
-            }
-        }
+        "image": image.startsWith("http") ? image : `${SITE_URL}${image}`,
+        "inLanguage": "it-IT"
     };
     return JSON.stringify(schema, null, 2);
 }

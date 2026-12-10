@@ -13,7 +13,7 @@ description: "Descrizione per Google (max 155 caratteri)"
 date: "YYYY-MM-DD"
 category: "seo"        # oppure: "eventi" oppure "team"
 author: "Julian Halili"  # o nome membro del team
-coverImage: "/images/brand/bg-venue-crowd.webp"
+coverImage: "/images/format/il-palqo/serata-envy-torino.webp"
 ---
 
 ## Categorie disponibili

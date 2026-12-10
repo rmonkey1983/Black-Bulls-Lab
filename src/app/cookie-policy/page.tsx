@@ -10,6 +10,7 @@ export const metadata: Metadata = {
         title: "Cookie Policy | Black Bulls Lab",
         description: "Informativa sull'utilizzo dei cookie della piattaforma Black Bulls Lab.",
         url: "/cookie-policy",
+        images: [{ url: "/images/og/serata-envy.webp", width: 1200, height: 630, alt: "Black Bulls Lab" }],
     },
     twitter: {
         title: "Cookie Policy | Black Bulls Lab",
@@ -19,26 +20,26 @@ export const metadata: Metadata = {
 
 export default function CookiePolicyPage() {
     return (
-        <main className="min-h-screen bg-black pb-24 text-zinc-300 font-sans">
+        <main className="min-h-screen bg-black-pure pb-24 text-zinc-300 font-sans">
             <ImmersiveHeader
                 id="cookie-hero"
                 title="COOKIE"
                 highlight="Policy"
-                subtitle="Dettagli tecnici per un&apos;esperienza fluida."
+                subtitle="Quali cookie usa il sito, a cosa servono e come gestire il consenso."
                 mediaUrl="/images/brand/bg-stage-lights.webp"
             />
 
-            <div className="max-w-4xl mx-auto px-6 -mt-12 md:-mt-24 relative z-20">
-                <div className="bg-zinc-900/50 backdrop-blur-xl border border-white/5 p-8 md:p-16 rounded-3xl space-y-12">
+            <div className="max-w-4xl mx-auto px-6 mt-12 md:mt-16 relative z-20">
+                <div className="border border-white/15 bg-black-elevated/25 p-7 md:p-14 space-y-12">
                     <section className="space-y-6">
-                        <h2 className="font-heading text-2xl font-bold uppercase tracking-wider text-white">Cosa sono i Cookie</h2>
+                        <h2 className="font-serif text-2xl md:text-3xl leading-[1.05] text-white">Cosa sono i Cookie</h2>
                         <p className="leading-relaxed">
                             I cookie sono piccoli file di testo che i siti visitati dall&apos;utente inviano al suo terminale, dove vengono memorizzati per essere poi ritrasmessi agli stessi siti alla successiva visita del medesimo utente.
                         </p>
                     </section>
 
                     <section className="space-y-6">
-                        <h2 className="font-heading text-2xl font-bold uppercase tracking-wider text-white">Tipologie di Cookie che utilizziamo</h2>
+                        <h2 className="font-serif text-2xl md:text-3xl leading-[1.05] text-white">Tipologie di Cookie che utilizziamo</h2>
                         <ul className="list-disc pl-6 space-y-3">
                             <li><strong>Cookie Tecnici</strong>: Necessari per il corretto funzionamento del sito.</li>
                             <li><strong>Cookie Analitici</strong>: Google Analytics 4 può essere attivato solo dopo il consenso alla categoria analytics, per comprendere come i visitatori interagiscono con i contenuti del sito.</li>
@@ -47,7 +48,7 @@ export default function CookiePolicyPage() {
                     </section>
 
                     <section className="space-y-6">
-                        <h2 className="font-heading text-2xl font-bold uppercase tracking-wider text-white">Google Analytics 4</h2>
+                        <h2 className="font-serif text-2xl md:text-3xl leading-[1.05] text-white">Google Analytics 4</h2>
                         <p className="leading-relaxed">
                             Il fornitore del servizio analytics è Google LLC, tramite Google Analytics 4. Il servizio è utilizzato per analizzare l&apos;uso del sito e le prestazioni dei contenuti. Prima di una scelta esplicita, l&apos;archiviazione analytics è disabilitata e Google Analytics non viene caricato. Con il consenso alla categoria analytics, l&apos;archiviazione analytics viene abilitata. I segnali pubblicitari restano disabilitati: <code>ad_storage</code>, <code>ad_user_data</code> e <code>ad_personalization</code> restano negati.
                         </p>
@@ -66,7 +67,7 @@ export default function CookiePolicyPage() {
                     </section>
 
                     <section className="space-y-6">
-                        <h2 className="font-heading text-2xl font-bold uppercase tracking-wider text-white">Gestione dei Consensi</h2>
+                        <h2 className="font-serif text-2xl md:text-3xl leading-[1.05] text-white">Gestione dei Consensi</h2>
                         <p className="leading-relaxed">
                             Al tuo primo accesso, un banner ti permetterà di scegliere quali categorie attivare. Puoi modificare la scelta in qualsiasi momento tramite “Preferenze Cookie” nel footer.
                         </p>

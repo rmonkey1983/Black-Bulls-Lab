@@ -52,7 +52,6 @@ export const metadata: Metadata = {
   creator: SITE_NAME,
   publisher: SITE_NAME,
   manifest: "/manifest.json",
-  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "it_IT",
@@ -62,10 +61,10 @@ export const metadata: Metadata = {
     description: "Format ed esperienze dal vivo in cui il pubblico è parte attiva.",
     images: [
       {
-        url: "/images/brand/bg-hero-wide.webp",
+        url: "/images/og/serata-envy.webp",
         width: 1200,
         height: 630,
-        alt: "Black Bulls Lab | Creatori di Emozioni",
+        alt: "Black Bulls Lab, esperienze dal vivo a Torino",
       },
     ],
   },
@@ -73,7 +72,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Esperienze dal vivo a Torino | Black Bulls Lab",
     description: "Format ed esperienze dal vivo a Torino per pubblico, aziende, feste private e location.",
-    images: ["/images/brand/bg-hero-wide.webp"],
+    images: ["/images/og/serata-envy.webp"],
   },
   robots: {
     index: true,
@@ -88,7 +87,7 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: "/brand/bbl-monogram.webp",
-    apple: "/brand/bbl-monogram.webp",
+    apple: "/brand/bbl-icon-192.png",
   },
   category: "entertainment",
 };

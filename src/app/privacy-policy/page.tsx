@@ -10,6 +10,7 @@ export const metadata: Metadata = {
     title: "Privacy Policy | Black Bulls Lab",
     description: "Informativa sulla privacy e trattamento dei dati personali del Black Bulls Lab e delle liste d'attesa dei format.",
     url: "/privacy-policy",
+    images: [{ url: "/images/og/serata-envy.webp", width: 1200, height: 630, alt: "Black Bulls Lab" }],
   },
   twitter: {
     title: "Privacy Policy | Black Bulls Lab",
@@ -19,27 +20,27 @@ export const metadata: Metadata = {
 
 export default function PrivacyPolicyPage() {
   return (
-    <main className="min-h-screen bg-black pb-24 text-zinc-300 font-sans">
+    <main className="min-h-screen bg-black-pure pb-24 text-zinc-300 font-sans">
       <ImmersiveHeader
         id="privacy-hero"
         title="PRIVACY"
         highlight="Policy"
-        subtitle="Trasparenza, protezione dei dati e rispetts della tua privacy."
+        subtitle="Quali dati raccogliamo, perché li trattiamo e come puoi esercitare i tuoi diritti."
         mediaUrl="/images/brand/bg-stage-lights.webp"
       />
 
-      <div className="max-w-4xl mx-auto px-6 -mt-12 md:-mt-24 relative z-20">
-        <div className="bg-zinc-900/50 backdrop-blur-xl border border-white/5 p-8 md:p-16 rounded-3xl space-y-12">
+      <div className="max-w-4xl mx-auto px-6 mt-12 md:mt-16 relative z-20">
+        <div className="border border-white/15 bg-black-elevated/25 p-7 md:p-14 space-y-12">
           
           <section className="space-y-4">
-            <h2 className="font-heading text-2xl font-bold uppercase tracking-wider text-white">1. Titolare del Trattamento</h2>
+            <h2 className="font-serif text-2xl md:text-3xl leading-[1.05] text-white">1. Titolare del Trattamento</h2>
             <p className="leading-relaxed">
               Il Titolare del Trattamento è <strong>Black Bulls Lab</strong>, con sede a Torino (TO). Per qualsiasi richiesta relativa alla protezione dei dati personali o per l&apos;esercizio dei diritti previsti dal GDPR, puoi contattarci all&apos;indirizzo email: <a href="mailto:eventi@blackbullslab.it" className="text-accent-gold underline">eventi@blackbullslab.it</a>.
             </p>
           </section>
 
           <section className="space-y-4">
-            <h2 className="font-heading text-2xl font-bold uppercase tracking-wider text-white">2. Dati Raccolti</h2>
+            <h2 className="font-serif text-2xl md:text-3xl leading-[1.05] text-white">2. Dati Raccolti</h2>
             <h3 className="text-lg font-bold text-white">Liste d&apos;attesa</h3>
             <p className="leading-relaxed">
               Tramite la landing page ed i moduli di iscrizione alle liste d&apos;attesa (in particolare per il format <em>&quot;A Cena con il Bugiardo&quot;</em>), raccogliamo i seguenti dati:
@@ -65,7 +66,7 @@ export default function PrivacyPolicyPage() {
           </section>
 
           <section className="space-y-4">
-            <h2 className="font-heading text-2xl font-bold uppercase tracking-wider text-white">3. Finalità e Base Giuridica</h2>
+            <h2 className="font-serif text-2xl md:text-3xl leading-[1.05] text-white">3. Finalità e Base Giuridica</h2>
             <ul className="list-disc pl-6 space-y-3 text-zinc-400 text-sm">
               <li>
                 <strong>Gestione Lista d&apos;Attesa ed Evento:</strong> I dati di contatto vengono utilizzati per gestire la pre-iscrizione alle sessioni pilota, inviare aggiornamenti sull&apos;apertura delle prenotazioni e comunicare data e location dell&apos;evento. <em>Base giuridica: Esecuzione di misure precontrattuali su richiesta dell&apos;interessato.</em>
@@ -83,14 +84,14 @@ export default function PrivacyPolicyPage() {
           </section>
 
           <section className="space-y-4">
-            <h2 className="font-heading text-2xl font-bold uppercase tracking-wider text-white">4. Piattaforme e Servizi Terzi</h2>
+            <h2 className="font-serif text-2xl md:text-3xl leading-[1.05] text-white">4. Piattaforme e Servizi Terzi</h2>
             <p className="leading-relaxed text-sm">
               I dati vengono memorizzati in modo sicuro attraverso infrastrutture database gestite tramite <strong>Supabase Inc.</strong>, nel rispetto delle normative europee di protezione dati. Le notifiche email delle richieste inviate dai moduli sono gestite tramite <strong>Resend</strong>. La protezione anti-spam del modulo di lista d&apos;attesa è affidata a <strong>Cloudflare Inc.</strong> (Turnstile). Per gli analytics del sito, Google Analytics 4 di <strong>Google LLC</strong> viene caricato solo dopo il consenso alla categoria analytics. Il rifiuto mantiene Google Analytics disabilitato.
             </p>
           </section>
 
           <section className="space-y-4">
-            <h2 className="font-heading text-2xl font-bold uppercase tracking-wider text-white">5. Analytics e Consenso</h2>
+            <h2 className="font-serif text-2xl md:text-3xl leading-[1.05] text-white">5. Analytics e Consenso</h2>
             <p className="leading-relaxed text-sm">
               Google Analytics 4 è utilizzato per comprendere l&apos;utilizzo del sito e le prestazioni dei contenuti. Gli eventi BBL inviati al servizio non contengono nome, email, telefono, azienda, messaggio, identificativo utente o altri dati personali provenienti dai moduli. L&apos;archiviazione analytics è negata prima del consenso e resta negata dopo il rifiuto; con il consenso analytics viene abilitata. I segnali pubblicitari <code>ad_storage</code>, <code>ad_user_data</code> e <code>ad_personalization</code> restano negati.
             </p>
@@ -100,7 +101,7 @@ export default function PrivacyPolicyPage() {
           </section>
 
           <section className="space-y-4">
-            <h2 className="font-heading text-2xl font-bold uppercase tracking-wider text-white">6. Conservazione e Diritti dell&apos;Interessato</h2>
+            <h2 className="font-serif text-2xl md:text-3xl leading-[1.05] text-white">6. Conservazione e Diritti dell&apos;Interessato</h2>
             <p className="leading-relaxed text-sm">
               I dati della lista d&apos;attesa saranno conservati per il tempo strettamente necessario all&apos;organizzazione della sessione e comunque non oltre 12 mesi dalla raccolta, salvo revoca o richiesta di cancellazione.
             </p>

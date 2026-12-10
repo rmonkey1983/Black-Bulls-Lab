@@ -28,6 +28,7 @@ interface CalendarioEvent {
   title?: string;
   description?: string;
   price?: number;
+  unit_price_cents?: number;
   image_url?: string;
   format?: string;
 }
@@ -65,7 +66,7 @@ export async function generateMetadata({
 
   return {
     title: `${displayTitle} — ${eventDate} | Black Bulls Lab`,
-    description: `Prenota il tuo posto per ${displayTitle} il ${eventDate}. Posti limitati.`,
+    description: `Prenota il tuo posto per ${displayTitle} il ${eventDate} a Torino con Black Bulls Lab.`,
     alternates: { canonical: `${SITE_URL}/calendario/${id}` },
     openGraph: {
       title: `${displayTitle} | Black Bulls Lab`,
@@ -102,13 +103,13 @@ export default async function EventDetailPage({
     if (process.env.NODE_ENV === 'development') {
       return (
         <div className="min-h-screen bg-black text-white flex items-center justify-center p-8">
-          <div className="max-w-2xl w-full bg-zinc-950 border border-red-500/30 rounded-2xl p-8 space-y-4">
+          <div className="max-w-2xl w-full bg-zinc-950 border border-red-500/30 p-8 space-y-4">
             <h1 className="text-red-400 font-bold text-lg uppercase tracking-widest">Evento non trovato — Debug Info</h1>
             <p className="text-zinc-400 text-sm"><strong className="text-white">ID cercato:</strong> {id}</p>
             <p className="text-zinc-400 text-sm"><strong className="text-white">Errore Supabase:</strong> {error?.message || 'Nessun record restituito'}</p>
             <p className="text-zinc-400 text-sm"><strong className="text-white">Codice errore:</strong> {error?.code || 'N/A'}</p>
-            <p className="text-zinc-500 text-xs mt-4">Verifica che la tabella Supabase contenga una riga con questo UUID e che le colonne <code className="text-[#FFD700]">event_date</code>, <code className="text-[#FFD700]">available_slots</code>, <code className="text-[#FFD700]">location_name</code> esistano.</p>
-            <Link href="/calendario" className="inline-block mt-4 text-xs text-[#FFD700] hover:underline">← Torna al Calendario</Link>
+            <p className="text-zinc-500 text-xs mt-4">Verifica che la tabella Supabase contenga una riga con questo UUID e che le colonne <code className="text-accent-gold">event_date</code>, <code className="text-accent-gold">available_slots</code>, <code className="text-accent-gold">location_name</code> esistano.</p>
+            <Link href="/calendario" className="inline-block mt-4 text-xs text-accent-gold hover:underline">← Torna al Calendario</Link>
           </div>
         </div>
       );
@@ -121,18 +122,54 @@ export default async function EventDetailPage({
 
   const displayTitle =
     event!.title || event!.location_name || "Evento Black Bulls Lab";
-  const price = event!.price ?? 50;
+  // Stesso ordine di priorità del checkout server: nessun prezzo di ripiego inventato.
+  const price: number | null =
+    typeof event!.unit_price_cents === "number" && event!.unit_price_cents > 0
+      ? event!.unit_price_cents / 100
+      : typeof event!.price === "number" && event!.price > 0
+      ? event!.price
+      : null;
+  const eventJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    name: displayTitle,
+    ...(event!.description ? { description: event!.description } : {}),
+    ...(event!.image_url ? { image: event!.image_url } : {}),
+    url: `${SITE_URL}/calendario/${event!.id}`,
+    startDate: event!.event_date,
+    eventStatus: "https://schema.org/EventScheduled",
+    eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+    location: {
+      "@type": "Place",
+      name: event!.location_name,
+      address: { "@type": "PostalAddress", streetAddress: event!.location_address, addressLocality: "Torino", addressCountry: "IT" },
+    },
+    organizer: { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: "Black Bulls Lab", url: SITE_URL },
+    ...(price !== null
+      ? {
+          offers: {
+            "@type": "Offer",
+            price: price.toString(),
+            priceCurrency: "EUR",
+            availability: isSoldOut ? "https://schema.org/SoldOut" : "https://schema.org/InStock",
+            url: `${SITE_URL}/calendario/${event!.id}`,
+          },
+        }
+      : {}),
+  };
+
   const availabilityPercent = Math.round(
     ((event!.total_slots - event!.available_slots) / event!.total_slots) * 100
   );
 
   return (
     <div className="min-h-screen bg-black text-white font-sans pt-24 pb-32 relative z-10">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(eventJsonLd).replace(/</g, "\\u003c") }} />
       {/* ── Back Link ── */}
       <div className="max-w-7xl mx-auto px-6 mb-8">
         <Link
           href="/calendario"
-          className="inline-flex items-center gap-2 text-zinc-500 hover:text-[#FFD700] transition-colors text-xs uppercase tracking-widest font-bold group"
+          className="inline-flex items-center gap-2 text-zinc-500 hover:text-accent-gold transition-colors text-xs uppercase tracking-widest font-bold group"
         >
           <ArrowLeft
             size={14}
@@ -153,7 +190,7 @@ export default async function EventDetailPage({
 
             {/* Cover Image */}
             {event.image_url ? (
-              <div className="relative aspect-video rounded-2xl overflow-hidden border border-zinc-900">
+              <div className="relative aspect-video overflow-hidden border border-zinc-900">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={event.image_url}
@@ -164,9 +201,9 @@ export default async function EventDetailPage({
               </div>
             ) : (
               /* Placeholder cover with date large */
-              <div className="relative aspect-video rounded-2xl overflow-hidden border border-zinc-900 bg-zinc-950 flex items-center justify-center">
+              <div className="relative aspect-video overflow-hidden border border-zinc-900 bg-zinc-950 flex items-center justify-center">
                 <div className="text-center">
-                  <div className="text-[#FFD700] text-xs uppercase tracking-[0.4em] font-bold mb-2">
+                  <div className="text-accent-gold text-xs uppercase tracking-[0.4em] font-bold mb-2">
                     {eventDate.toLocaleString("it-IT", { month: "long" })}{" "}
                     {eventDate.getFullYear()}
                   </div>
@@ -175,15 +212,15 @@ export default async function EventDetailPage({
                   </div>
                 </div>
                 {/* Decorative corner lines */}
-                <div className="absolute top-4 left-4 w-8 h-8 border-t border-l border-[#FFD700]/20" />
-                <div className="absolute bottom-4 right-4 w-8 h-8 border-b border-r border-[#FFD700]/20" />
+                <div className="absolute top-4 left-4 w-8 h-8 border-t border-l border-accent-gold/20" />
+                <div className="absolute bottom-4 right-4 w-8 h-8 border-b border-r border-accent-gold/20" />
               </div>
             )}
 
             {/* Title & Format */}
             <div>
               {event.format && (
-                <span className="inline-block text-[10px] uppercase tracking-[0.3em] font-bold text-[#FFD700] border border-[#FFD700]/20 bg-[#FFD700]/5 px-3 py-1 rounded-full mb-4">
+                <span className="inline-block text-[10px] uppercase tracking-[0.3em] font-bold text-accent-gold border border-accent-gold/20 bg-accent-gold/5 px-3 py-1 rounded-full mb-4">
                   {event.format}
                 </span>
               )}
@@ -194,8 +231,8 @@ export default async function EventDetailPage({
 
             {/* Quick Info Strip */}
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-              <div className="bg-zinc-950 border border-zinc-900 rounded-xl p-5 flex items-start gap-3">
-                <Calendar size={18} className="text-[#FFD700]/60 shrink-0 mt-0.5" />
+              <div className="bg-zinc-950 border border-zinc-900 p-5 flex items-start gap-3">
+                <Calendar size={18} className="text-accent-gold/60 shrink-0 mt-0.5" />
                 <div>
                   <p className="text-[10px] uppercase tracking-widest text-zinc-600 font-bold mb-1">
                     Data
@@ -210,8 +247,8 @@ export default async function EventDetailPage({
                 </div>
               </div>
 
-              <div className="bg-zinc-950 border border-zinc-900 rounded-xl p-5 flex items-start gap-3">
-                <Clock size={18} className="text-[#FFD700]/60 shrink-0 mt-0.5" />
+              <div className="bg-zinc-950 border border-zinc-900 p-5 flex items-start gap-3">
+                <Clock size={18} className="text-accent-gold/60 shrink-0 mt-0.5" />
                 <div>
                   <p className="text-[10px] uppercase tracking-widest text-zinc-600 font-bold mb-1">
                     Orario
@@ -225,25 +262,31 @@ export default async function EventDetailPage({
                 </div>
               </div>
 
-              <div className="bg-zinc-950 border border-zinc-900 rounded-xl p-5 flex items-start gap-3">
-                <Ticket size={18} className="text-[#FFD700]/60 shrink-0 mt-0.5" />
+              <div className="bg-zinc-950 border border-zinc-900 p-5 flex items-start gap-3">
+                <Ticket size={18} className="text-accent-gold/60 shrink-0 mt-0.5" />
                 <div>
                   <p className="text-[10px] uppercase tracking-widest text-zinc-600 font-bold mb-1">
                     Prezzo
                   </p>
                   <p className="text-white text-sm font-semibold">
-                    €{price}{" "}
-                    <span className="text-zinc-600 font-normal text-xs">/ persona</span>
+                    {price !== null ? (
+                      <>
+                        €{price}{" "}
+                        <span className="text-zinc-600 font-normal text-xs">/ persona</span>
+                      </>
+                    ) : (
+                      "Da confermare"
+                    )}
                   </p>
                 </div>
               </div>
             </div>
 
             {/* Availability Bar */}
-            <div className="bg-zinc-950 border border-zinc-900 rounded-2xl p-6">
+            <div className="bg-zinc-950 border border-zinc-900 p-6">
               <div className="flex items-center justify-between mb-3">
                 <div className="flex items-center gap-2">
-                  <Users size={16} className="text-[#FFD700]/60" />
+                  <Users size={16} className="text-accent-gold/60" />
                   <span className="text-xs uppercase tracking-widest text-zinc-500 font-bold">
                     Disponibilità
                   </span>
@@ -265,7 +308,7 @@ export default async function EventDetailPage({
               <div className="h-2 bg-zinc-900 rounded-full overflow-hidden">
                 <div
                   className={`h-full rounded-full transition duration-700 ${
-                    isSoldOut ? "bg-red-500" : "bg-[#FFD700]"
+                    isSoldOut ? "bg-red-500" : "bg-accent-gold"
                   }`}
                   style={{ width: `${availabilityPercent}%` }}
                 />
@@ -279,7 +322,7 @@ export default async function EventDetailPage({
             {/* Description */}
             {event.description && (
               <div className="prose prose-invert prose-zinc max-w-none">
-                <h2 className="text-xs uppercase tracking-[0.3em] text-[#FFD700] font-bold mb-4">
+                <h2 className="text-xs uppercase tracking-[0.3em] text-accent-gold font-bold mb-4">
                   L&apos;Esperienza
                 </h2>
                 <p className="text-zinc-300 leading-relaxed text-base whitespace-pre-line">
@@ -289,14 +332,14 @@ export default async function EventDetailPage({
             )}
 
             {/* Location Map */}
-            <div className="bg-zinc-950 border border-zinc-900 rounded-2xl p-6">
-              <h2 className="text-xs uppercase tracking-[0.3em] text-[#FFD700] font-bold mb-4 flex items-center gap-2">
+            <div className="bg-zinc-950 border border-zinc-900 p-6">
+              <h2 className="text-xs uppercase tracking-[0.3em] text-accent-gold font-bold mb-4 flex items-center gap-2">
                 <MapPin size={14} /> Location
               </h2>
               <p className="text-white font-semibold mb-1">{event.location_name}</p>
               <p className="text-zinc-500 text-sm mb-5">{event.location_address}</p>
               {/* Embedded Google Maps iframe */}
-              <div className="rounded-xl overflow-hidden border border-zinc-800 aspect-16/7">
+              <div className="overflow-hidden border border-zinc-800 aspect-16/7">
                 <iframe
                   title="Mappa Location"
                   width="100%"
@@ -317,7 +360,7 @@ export default async function EventDetailPage({
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 mt-4 text-[10px] uppercase tracking-widest font-bold text-zinc-500 hover:text-[#FFD700] transition-colors"
+                className="inline-flex items-center gap-2 mt-4 text-[10px] uppercase tracking-widest font-bold text-zinc-500 hover:text-accent-gold transition-colors"
               >
                 <MapPin size={12} /> Apri in Google Maps
               </a>
@@ -329,8 +372,8 @@ export default async function EventDetailPage({
           ══════════════════════════════════════════ */}
           <div className="lg:sticky lg:top-28 space-y-4">
             {/* Form Header */}
-            <div className="bg-zinc-950 border border-[#FFD700]/20 rounded-2xl p-6">
-              <div className="h-0.5 w-full bg-[#FFD700] rounded-full mb-6" />
+            <div className="bg-zinc-950 border border-accent-gold/20 p-6">
+              <div className="h-0.5 w-full bg-accent-gold rounded-full mb-6" />
               <h2 className="text-xl font-black uppercase tracking-widest text-white mb-1">
                 Prenota il tuo posto
               </h2>
@@ -339,12 +382,22 @@ export default async function EventDetailPage({
               </p>
             </div>
 
-            <EventDetailBookingForm
-              eventId={event.id}
-              eventTitle={displayTitle}
-              eventPrice={price}
-              availableSlots={event.available_slots}
-            />
+            {price !== null ? (
+              <EventDetailBookingForm
+                eventId={event.id}
+                eventTitle={displayTitle}
+                eventPrice={price}
+                availableSlots={event.available_slots}
+              />
+            ) : (
+              <div className="bg-zinc-950 border border-zinc-900 p-6 text-sm text-zinc-400 leading-relaxed">
+                Le prenotazioni online per questa data non sono ancora aperte.{" "}
+                <Link href="/contatti" className="text-accent-gold underline underline-offset-4 hover:text-white">
+                  Scrivici per informazioni
+                </Link>
+                .
+              </div>
+            )}
           </div>
         </div>
       </div>
