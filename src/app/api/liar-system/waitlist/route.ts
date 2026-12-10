@@ -89,10 +89,15 @@ export async function POST(req: Request) {
         "https://www.blackbullslab.com",
         "http://localhost:3000",
         "http://localhost:3001",
+        // URL del deploy corrente forniti da Netlify, se presenti.
+        ...[process.env.URL, process.env.DEPLOY_URL, process.env.DEPLOY_PRIME_URL].filter(
+          (value): value is string => Boolean(value)
+        ),
       ];
-      const isAllowedOrigin =
-        allowedOrigins.includes(origin) ||
-        (origin.endsWith(".netlify.app") && origin.includes("blackbullslab"));
+      // Solo il sito Netlify "blackbullslab" e le sue anteprime (es. deploy-preview-12--blackbullslab.netlify.app):
+      // un controllo per sottostringa accetterebbe anche domini di terzi come blackbullslab-evil.netlify.app.
+      const isNetlifyOrigin = /^https:\/\/(?:[a-z0-9-]+--)?blackbullslab\.netlify\.app$/.test(origin);
+      const isAllowedOrigin = allowedOrigins.includes(origin) || isNetlifyOrigin;
 
       if (!isAllowedOrigin) {
         return NextResponse.json(

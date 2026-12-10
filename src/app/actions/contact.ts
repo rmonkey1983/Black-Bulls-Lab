@@ -2,6 +2,7 @@
 
 import { z } from "zod";
 import { CONTACT_EMAIL } from "@/lib/constants";
+import { escapeHtml } from "@/lib/html";
 import { saveContactRequest, setContactEmailStatus } from "@/lib/contactRequests";
 
 export type LeadType = "corporate" | "private" | "partner" | "contact";
@@ -25,16 +26,6 @@ export interface ContactSubmissionData {
     capacity?: string;
     city?: string;
     b_contact_name?: string;
-}
-
-function escapeHtml(value: string): string {
-    return value.replace(/[&<>"']/g, (character) => ({
-        "&": "&amp;",
-        "<": "&lt;",
-        ">": "&gt;",
-        '"': "&quot;",
-        "'": "&#39;",
-    })[character] ?? character);
 }
 
 function formatField(label: string, value?: string): string {

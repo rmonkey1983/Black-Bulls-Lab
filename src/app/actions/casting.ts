@@ -2,15 +2,20 @@
 
 import { CONTACT_EMAIL } from "@/lib/constants";
 import { supabase } from "@/lib/supabase";
+import { escapeHtml } from "@/lib/html";
 
 export async function submitCasting(formData: FormData) {
     // Extract fields
-    const name = formData.get("name") as string;
-    const email = formData.get("email") as string;
-    const phone = formData.get("phone") as string;
-    const age = formData.get("age") as string;
-    const signature_song = formData.get("signature_song") as string;
-    const media_link = formData.get("media_link") as string;
+    const field = (key: string) => {
+        const value = formData.get(key);
+        return typeof value === "string" ? value.trim() : "";
+    };
+    const name = field("name");
+    const email = field("email");
+    const phone = field("phone");
+    const age = field("age");
+    const signature_song = field("signature_song");
+    const media_link = field("media_link");
 
     const honeypot = formData.get("b_contact_name") as string;
 
@@ -34,9 +39,9 @@ export async function submitCasting(formData: FormData) {
                     name,
                     email,
                     phone,
-                    age,
+                    age: age || null,
                     signature_song,
-                    media_link,
+                    media_link: media_link || null,
                 }
             ]);
 
@@ -55,15 +60,15 @@ export async function submitCasting(formData: FormData) {
             await resend.emails.send({
                 from: "Black Bulls Lab <info@blackbullslab.com>",
                 to: [CONTACT_EMAIL],
-                subject: `Nuova Candidatura Casting: ${name}`,
+                subject: `Nuova Candidatura Casting: ${name.replace(/[\r\n]+/g, " ").slice(0, 120)}`,
                 html: `
                     <h2>Nuova candidatura per The Golden Voice</h2>
-                    <p><strong>Nome:</strong> ${name}</p>
-                    <p><strong>Email:</strong> ${email}</p>
-                    <p><strong>Telefono:</strong> ${phone}</p>
-                    <p><strong>Età:</strong> ${age}</p>
-                    <p><strong>Brano:</strong> ${signature_song}</p>
-                    <p><strong>Media Link:</strong> ${media_link || "Nessuno"}</p>
+                    <p><strong>Nome:</strong> ${escapeHtml(name)}</p>
+                    <p><strong>Email:</strong> ${escapeHtml(email)}</p>
+                    <p><strong>Telefono:</strong> ${escapeHtml(phone)}</p>
+                    <p><strong>Età:</strong> ${escapeHtml(age)}</p>
+                    <p><strong>Brano:</strong> ${escapeHtml(signature_song)}</p>
+                    <p><strong>Media Link:</strong> ${escapeHtml(media_link || "Nessuno")}</p>
                     <hr />
                     <p><em>Gestisci la candidatura dalla dashboard Supabase.</em></p>
                 `,
@@ -72,7 +77,7 @@ export async function submitCasting(formData: FormData) {
             console.error("Non-critical error: failed to send casting notification email", emailErr);
         }
 
-        return { success: true, message: "CANDIDATURA INVIATA CON SUCCESSO!" };
+        return { success: true, message: "Richiesta inviata. Ti ricontattiamo quando il concorso sarà definito." };
     } catch (err) {
         console.error("Unexpected error submitting casting:", err);
         return {
