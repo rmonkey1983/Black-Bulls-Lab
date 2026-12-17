@@ -86,6 +86,10 @@ export const homepageMetadata: Metadata = {
   alternates: {
     canonical: BASE_URL,
   },
+  // Verifica proprietà Google Business Profile (solo homepage).
+  other: {
+    "business-profile-verification": "83IU16-cK6MmwPJG8uWa8ysBMxrcE0wj0VddiT0Fq8U",
+  },
 };
 
 // ─── Pagina Corporate (/eventi-aziendali) ────────────────────────────────────
