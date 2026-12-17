@@ -23,7 +23,7 @@ export async function generateMetadata({
   if (!member) return {};
 
   const url = `${SITE_URL}/team/${member.id}`;
-  const description = truncateAtWord(member.bio, 155);
+  const description = member.seoDescription ?? truncateAtWord(member.bio, 155);
 
   return {
     title: member.name,

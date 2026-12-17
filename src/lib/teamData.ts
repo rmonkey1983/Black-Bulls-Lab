@@ -7,6 +7,8 @@ export interface TeamMember {
     name: string;
     role: string;
     bio: string;
+    /** Meta description (max ~155 caratteri) quando la bio è troppo lunga per essere usata intera. */
+    seoDescription?: string;
     fullBio?: string; // Usiamo questo per la pagina singola
     formazione?: string[];
     qualifiche?: string[];
@@ -52,6 +54,7 @@ export const teamMembers: TeamMember[] = [
         id: "maurizio",
         name: "Maurizio Percassi",
         role: "Stand-up Comedian, Improvvisatore & MC",
+        seoDescription: "Maurizio Percassi, stand-up comedian e improvvisatore torinese: comicità osservazionale su vizi e situazioni quotidiane, con il pubblico al centro.",
         bio: "Nato e cresciuto a Torino, Maurizio trasforma ogni vizio e situazione quotidiana in materiale comico. Un artista che unisce ritmo, presenza scenica e una sincerità disarmante.", 
         fullBio: "Stand-up comedian e improvvisatore nato e cresciuto tra le strade di Torino, Maurizio Percassi è la prova vivente che la leggerezza è una cosa estremamente seria.\n\nLa sua è una comicità osservazionale: parla di vizi, di situazioni imbarazzanti e di quei pensieri inconfessabili che tutti noi facciamo, ma che solo lui ha il coraggio di urlare in un microfono. Maurizio scrive battute quotidianamente — spaziando dall'assurdo al quotidiano — guidato dalla convinzione che ridere di se stessi sia la forma più alta di intelligenza.\n\nMa Maurizio non è solo un uomo di parola. Il suo passato (e presente) si divide tra il bancone da barista e il palco da ballerino: un mix che gli ha conferito un ritmo e una presenza scenica fuori dal comune. Per lui, ogni incontro o imprevisto della vita è materiale fertile per lo show, per questo l'interazione con il pubblico è una parte centrale dei suoi spettacoli.",
         formazione: [

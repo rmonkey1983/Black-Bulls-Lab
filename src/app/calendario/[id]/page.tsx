@@ -54,7 +54,8 @@ export async function generateMetadata({
     .eq("id", id)
     .single();
 
-  if (!data) return { title: "Evento | Black Bulls Lab" };
+  // Il suffisso " | Black Bulls Lab" lo aggiunge il template del layout.
+  if (!data) return { title: "Evento" };
 
   const displayTitle =
     data.title || data.location_name || "Evento Black Bulls Lab";
@@ -65,7 +66,7 @@ export async function generateMetadata({
   });
 
   return {
-    title: `${displayTitle} — ${eventDate} | Black Bulls Lab`,
+    title: `${displayTitle} — ${eventDate}`,
     description: `Prenota il tuo posto per ${displayTitle} il ${eventDate} a Torino con Black Bulls Lab.`,
     alternates: { canonical: `${SITE_URL}/calendario/${id}` },
     openGraph: {

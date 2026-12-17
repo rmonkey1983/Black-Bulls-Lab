@@ -4,7 +4,7 @@ import { SITE_URL } from "@/lib/constants";
 
 export const metadata = buildFormatMetadata({
   title: "A Cena con il Bugiardo",
-  description: "Una cena. Un bugiardo. Nessun attore. Entra nella lista d’attesa per la sessione pilota a Torino.",
+  description: "Cena interattiva a Torino senza attori: ricevi informazioni riservate e provi a capire chi sta mentendo. Entra nella lista d’attesa per la sessione pilota.",
   slug: "a-cena-con-il-bugiardo",
   image: `${SITE_URL}/images/format/a-cena-con-il-bugiardo/og.webp`,
   keywords: ["A Cena con il Bugiardo", "esperienza sociale Torino", "cena interattiva"],

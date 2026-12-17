@@ -3,11 +3,11 @@ import { AboutClient, ABOUT_FAQS } from "./AboutClient";
 import { SITE_URL } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "Chi siamo, format ed esperienze dal vivo a Torino",
+  title: "Chi siamo: esperienze dal vivo a Torino",
   description: "Black Bulls Lab è il laboratorio creativo di Torino che progetta format ed esperienze dal vivo per pubblico, aziende, privati e location.",
   alternates: { canonical: `${SITE_URL}/chi-siamo` },
   openGraph: {
-    title: "Chi siamo | Black Bulls Lab, format ed esperienze dal vivo a Torino",
+    title: "Chi siamo: esperienze dal vivo a Torino | Black Bulls Lab",
     description: "Scopri Black Bulls Lab: format, partecipazione e regia per esperienze dal vivo a Torino e in Piemonte.",
     url: `${SITE_URL}/chi-siamo`,
     images: [{ url: "/images/og/bg-stage-lights.webp", width: 1200, height: 630, alt: "Black Bulls Lab" }],

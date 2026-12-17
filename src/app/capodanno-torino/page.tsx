@@ -107,7 +107,7 @@ const CAPODANNO_FAQS = [
 
 // ─── Metadata ────────────────────────────────────────────────────────────────
 
-const META_TITLE = "Capodanno a Torino: cena, musica dal vivo e DJ set";
+const META_TITLE = "Capodanno a Torino: cena musicale e DJ set";
 const META_DESCRIPTION =
   "Capodanno 2027 a Torino all’XO di Via Po: cena con musica dal vivo, brindisi di mezzanotte e DJ set per tutta la notte. Vino incluso, 80 € a persona.";
 

@@ -1,5 +1,13 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import type { Metadata } from "next";
+
+// Titolo proprio per la 404 (senza, eredita quello della homepage) e niente
+// "index, follow" ereditato dal layout: la pagina non va indicizzata.
+export const metadata: Metadata = {
+  title: "Pagina non trovata",
+  robots: { index: false, follow: true },
+};
 
 const LINKS = [
   { label: "Esperienze", href: "/format" },

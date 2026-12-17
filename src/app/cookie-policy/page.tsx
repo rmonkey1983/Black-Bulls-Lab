@@ -4,17 +4,17 @@ import { ImmersiveHeader } from "@/components/layout/ImmersiveHeader";
 
 export const metadata: Metadata = {
     title: { absolute: "Cookie Policy | Black Bulls Lab" },
-    description: "Informativa sull'utilizzo dei cookie della piattaforma Black Bulls Lab.",
+    description: "Quali cookie usa il sito di Black Bulls Lab, come funziona Google Analytics 4 (attivo solo con il tuo consenso) e come modificare o revocare la scelta.",
     alternates: { canonical: "/cookie-policy" },
     openGraph: {
         title: "Cookie Policy | Black Bulls Lab",
-        description: "Informativa sull'utilizzo dei cookie della piattaforma Black Bulls Lab.",
+        description: "Quali cookie usa il sito di Black Bulls Lab, come funziona Google Analytics 4 (attivo solo con il tuo consenso) e come modificare o revocare la scelta.",
         url: "/cookie-policy",
         images: [{ url: "/images/og/serata-envy.webp", width: 1200, height: 630, alt: "Black Bulls Lab" }],
     },
     twitter: {
         title: "Cookie Policy | Black Bulls Lab",
-        description: "Informativa sull'utilizzo dei cookie della piattaforma Black Bulls Lab.",
+        description: "Quali cookie usa il sito di Black Bulls Lab, come funziona Google Analytics 4 (attivo solo con il tuo consenso) e come modificare o revocare la scelta.",
     },
 };
 
