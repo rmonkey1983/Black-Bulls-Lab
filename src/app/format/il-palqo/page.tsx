@@ -24,7 +24,8 @@ export default function IlPalqoPage() {
     const serviceLd = getFormatServiceJsonLd({
         name: "Il PalQo",
         description: "Un dinner & show live con stand-up, improvvisazione, conduzione e interazione con il pubblico a Torino.",
-        image: `${SITE_URL}/images/brand/bg-stage-lights.webp`,
+        // Foto reale della serata mostrata nella pagina.
+        image: `${SITE_URL}/images/format/il-palqo/serata-envy-torino.webp`,
         url: `${SITE_URL}/format/il-palqo`,
         serviceType: "Dinner & show live",
     });

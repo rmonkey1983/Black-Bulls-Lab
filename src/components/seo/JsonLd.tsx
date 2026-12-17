@@ -17,11 +17,6 @@ export function WebSiteSchema() {
             "@id": `${SITE_URL}/#organization`,
             name: SITE_NAME,
         },
-        potentialAction: {
-            "@type": "SearchAction",
-            target: `${SITE_URL}/blog?search={search_term_string}`,
-            "query-input": "required name=search_term_string",
-        },
     };
 
     return (

@@ -95,9 +95,9 @@ export function BlogList({ posts }: BlogListProps) {
                 </div>
 
                 <div className="space-y-2">
-                  <h3 className="font-serif text-2xl text-white group-hover:text-accent-gold transition-colors leading-tight line-clamp-2">
+                  <h2 className="font-serif text-2xl text-white group-hover:text-accent-gold transition-colors leading-tight line-clamp-2">
                     {post.title}
-                  </h3>
+                  </h2>
                   <p className="font-sans text-zinc-400 text-sm font-light leading-relaxed text-pretty line-clamp-2">
                     {post.description}
                   </p>

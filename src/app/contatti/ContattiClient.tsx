@@ -171,6 +171,7 @@ export function ContattiClient() {
           </div>
 
           {/* 2. ELEGANT CONTACT METHOD CARDS */}
+          <h2 className="sr-only">Come contattarci</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto pt-10">
             {[
               {
