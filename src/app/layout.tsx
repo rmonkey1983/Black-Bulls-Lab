@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Mohave, Rock_Salt, Inter, Syne, Fraunces } from "next/font/google";
+import { Inter, Syne, Fraunces } from "next/font/google";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import { WebSiteSchema } from "@/components/seo/JsonLd";
@@ -12,20 +12,8 @@ import { SITE_URL, SITE_NAME, SITE_KEYWORDS } from "@/lib/constants";
 import { buildOrganizationSchema } from "@/lib/schemas";
 import "./globals.css";
 
-const mohave = Mohave({
-  variable: "--font-mohave",
-  subsets: ["latin"],
-});
-
-
 const inter = Inter({
   variable: "--font-inter",
-  subsets: ["latin"],
-});
-
-const rockSalt = Rock_Salt({
-  weight: "400",
-  variable: "--font-rock-salt",
   subsets: ["latin"],
 });
 
@@ -68,11 +56,11 @@ export const metadata: Metadata = {
       },
     ],
   },
+  // Solo il tipo di card: titolo, descrizione e immagine non vanno ereditati
+  // dalle pagine figlie (mostrerebbero quelli della homepage). Senza tag
+  // twitter:* specifici, X usa og:title, og:description e og:image della pagina.
   twitter: {
     card: "summary_large_image",
-    title: "Esperienze dal vivo a Torino | Black Bulls Lab",
-    description: "Format ed esperienze dal vivo a Torino per pubblico, aziende, feste private e location.",
-    images: ["/images/og/serata-envy.webp"],
   },
   robots: {
     index: true,
@@ -115,7 +103,7 @@ export default function RootLayout({
       </head>
       <body
         suppressHydrationWarning
-        className={`${inter.variable} ${mohave.variable} ${rockSalt.variable} ${syne.variable} ${fraunces.variable} font-sans antialiased text-white min-h-screen relative selection:bg-accent-gold selection:text-black flex flex-col bg-black-pure`}
+        className={`${inter.variable} ${syne.variable} ${fraunces.variable} font-sans antialiased text-white min-h-screen relative selection:bg-accent-gold selection:text-black flex flex-col bg-black-pure`}
       >
         <ClientOnlyWrappers />
         <Navbar />

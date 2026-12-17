@@ -26,8 +26,6 @@
   --font-syne: var(--font-syne);
   --font-inter: var(--font-inter);
   --font-heading: var(--font-syne);
-  --font-rock-salt: var(--font-rock-salt);
-  --font-mohave: var(--font-mohave);
 }
 
 @layer base {
