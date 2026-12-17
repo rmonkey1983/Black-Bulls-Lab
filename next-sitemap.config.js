@@ -56,6 +56,7 @@ const PAGE_IMAGES = {
   '/chi-siamo': ['/images/format/il-palqo/serata-envy-torino.webp'],
   '/format/il-palqo': ['/images/format/il-palqo/serata-envy-torino.webp'],
   '/format/a-cena-con-il-bugiardo': ['/images/format/a-cena-con-il-bugiardo/card.webp'],
+  '/format/cena-con-delitto': ['/images/format/cena-con-delitto/scena-tra-i-tavoli.webp', '/images/format/cena-con-delitto/compagnia-in-costume.webp', '/images/format/cena-con-delitto/manuel-epifani-in-scena.webp'],
   '/capodanno-torino': ['/images/eventi/capodanno/sala-bar.webp', '/images/eventi/capodanno/sala-palco.webp'],
   '/team/manuel': ['/images/team/emanuel-epifani.webp'],
   '/team/maurizio': ['/images/team/maurizio-percasi-v2.webp'],

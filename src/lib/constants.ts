@@ -77,7 +77,7 @@ export const EXPERIMENTS = [
         href: "/format/cena-con-delitto", 
         subtitle: "Un caso da ricostruire durante la cena.",
         desc: "Cena e indagine dal vivo",
-        image: "/images/brand/bg-stage-lights.webp",
+        image: "/images/format/cena-con-delitto/scena-tra-i-tavoli.webp",
         badge: "Cena investigativa"
     },
     { 

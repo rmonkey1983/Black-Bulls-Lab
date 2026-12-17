@@ -9,7 +9,6 @@ import { useGSAP } from "@/hooks/useGSAP";
 import { useCinematic } from "@/hooks/useCinematic";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { PrimaryButton } from "@/components/ui/PrimaryButton";
-import { FormatPaths } from "@/components/events/FormatPaths";
 import { PremiumCard } from "@/components/ui/PremiumCard";
 import { buildWAUrl, WA_MESSAGES } from "@/lib/whatsapp";
 
@@ -113,6 +112,9 @@ export function CenaConDelittoClient() {
                         Segui gli indizi tra una portata e l’altra <br className="hidden md:block" />
                         e ricostruisci il caso insieme al tuo tavolo.
                     </p>
+                    <p className="mt-6 font-syne text-xs font-bold uppercase tracking-[0.16em] text-accent-gold">
+                        Con la compagnia di Invito a Cena con Delitto
+                    </p>
                 </div>
 
                 <div className="pt-12 flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -150,10 +152,10 @@ title="UN CASO"
                 />
                 <div className="space-y-12 font-inter text-lg md:text-xl text-zinc-300 leading-relaxed">
                     <p>
-                        Cena con Delitto è una cena con un’indagine: durante la serata la storia va avanti e il caso si costruisce un indizio alla volta.
+                        Cena con Delitto è uno spettacolo teatrale interattivo, un giallo tra commedia e thriller che va in scena durante la cena. Gli attori recitano tra i tavoli e il caso si costruisce un indizio alla volta.
                     </p>
                     <p>
-                        Osservi, ascolti, confronti le tue idee con gli altri e provi a ricostruire ciò che è accaduto.
+                        Osservi, ascolti, confronti le tue idee con gli altri e provi a scoprire chi è il colpevole.
                     </p>
                     <Link href="/blog/dietro-le-quinte-cena-con-delitto" className="inline-flex min-h-11 items-center gap-2 font-syne text-xs font-bold uppercase tracking-[.12em] text-accent-gold hover:text-white">
                         Dietro le quinte: come la progettiamo <ArrowRight size={15} aria-hidden="true" />
@@ -163,12 +165,12 @@ title="UN CASO"
 
             <div className="relative aspect-square">
                 <PremiumCard className="h-full">
-                    <Image 
-                        src="/images/brand/bg-stage-lights.webp"
-                        alt=""
+                    <Image
+                        src="/images/format/cena-con-delitto/compagnia-in-costume.webp"
+                        alt="Gli attori di Invito a Cena con Delitto in costume di scena"
                         fill
                         sizes="(max-width: 1024px) 100vw, 50vw"
-                        className="object-cover grayscale opacity-30 group-hover:grayscale-0 group-hover:opacity-50 transition-[filter,opacity] duration-1000"
+                        className="object-cover opacity-70 group-hover:opacity-90 transition-opacity duration-1000"
                     />
                     <div className="absolute inset-0 bg-linear-to-t from-black-pure via-transparent to-transparent opacity-90" />
                     <div className="absolute bottom-12 left-12">
@@ -218,12 +220,6 @@ title="TRE MOMENTI."
             </div>
         </div>
       </section>
-
-      <FormatPaths
-        whatsappHref={buildWAUrl(WA_MESSAGES.cenaConDelitto)}
-        joinText="Le date pubbliche vengono pubblicate nel calendario. Scrivici su WhatsApp e ti diciamo quali sono le prossime."
-        organizeText="Raccontaci gruppo, occasione e location: valutiamo insieme come portare la Cena con Delitto al tuo evento, a Torino e in Piemonte."
-      />
 
     </div>
   );
