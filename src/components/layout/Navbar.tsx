@@ -35,11 +35,22 @@ export default function Navbar() {
       aria-label="Main navigation"
       className={cn(
         "fixed top-0 left-0 right-0 z-50 transition-all duration-700 ease-in-out",
-        scrolled
-          ? "h-16 lg:h-20 bg-black-pure/85 backdrop-blur-xl border-b border-white/6"
-          : "h-20 lg:h-24 bg-transparent border-b border-transparent"
+        scrolled ? "h-16 lg:h-20" : "h-20 lg:h-24"
       )}
     >
+      {/* Scrolled background lives on its own layer: a backdrop-filter on the
+          <nav> itself would become the containing block of the fixed mobile
+          menu and clip it to the navbar height once the page is scrolled. */}
+      <div
+        aria-hidden="true"
+        className={cn(
+          "absolute inset-0 border-b transition-all duration-700 ease-in-out",
+          scrolled
+            ? "bg-black-pure/85 backdrop-blur-xl border-white/6"
+            : "bg-transparent border-transparent"
+        )}
+      />
+
       {/* Gold accent line at very top */}
       <div
         className={cn(
