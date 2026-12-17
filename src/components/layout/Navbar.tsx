@@ -69,7 +69,7 @@ export default function Navbar() {
         <Link
           href="/"
           aria-label="Black Bulls Lab — Home"
-          className="relative z-[110] flex-none"
+          className="relative z-110 flex-none"
           onClick={() => setMenuOpen(false)}
         >
           <Image
@@ -77,7 +77,7 @@ export default function Navbar() {
             alt="Black Bulls Lab"
             width={951}
             height={537}
-            className="hidden lg:block w-[145px] h-auto object-contain"
+            className="hidden lg:block w-36.25 h-auto object-contain"
             priority
           />
           <Image
@@ -198,7 +198,7 @@ export default function Navbar() {
                   href={SOCIAL_LINKS.instagram}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="font-syne text-xs font-semibold uppercase tracking-[0.1em] text-text-secondary hover:text-accent-gold transition-colors duration-500"
+                  className="font-syne text-xs font-semibold uppercase tracking-widest text-text-secondary hover:text-accent-gold transition-colors duration-500"
                   suppressHydrationWarning
                 >
                   Instagram
@@ -207,7 +207,7 @@ export default function Navbar() {
                   href={SOCIAL_LINKS.facebook}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="font-syne text-xs font-semibold uppercase tracking-[0.1em] text-text-secondary hover:text-accent-gold transition-colors duration-500"
+                  className="font-syne text-xs font-semibold uppercase tracking-widest text-text-secondary hover:text-accent-gold transition-colors duration-500"
                   suppressHydrationWarning
                 >
                   Facebook
@@ -216,13 +216,13 @@ export default function Navbar() {
                   href={SOCIAL_LINKS.tiktok}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="font-syne text-xs font-semibold uppercase tracking-[0.1em] text-text-secondary hover:text-accent-gold transition-colors duration-500"
+                  className="font-syne text-xs font-semibold uppercase tracking-widest text-text-secondary hover:text-accent-gold transition-colors duration-500"
                   suppressHydrationWarning
                 >
                   TikTok
                 </a>
               </div>
-              <span className="font-syne text-xs uppercase tracking-[0.1em] text-text-secondary/75 italic">
+              <span className="font-syne text-xs uppercase tracking-widest text-text-secondary/75 italic">
                 Torino e Piemonte
               </span>
             </div>
